@@ -29,7 +29,7 @@
 \begin{align*}
 A \triangle B & = (A \setminus B) \cup* (B \setminus A) = (A \cap* B^c) \cup* (B \cap* A^c) \\
 & = (B^c \cap* A) \cup* (A^c \cap* B) = (B^c \setminus A^c) \cup* (A^c \setminus B^c) \\
-& = A^c \triangle B^c.
+& = A^c \triangle B^c. \score{6}
 \end{align*}
 \end{solution}
 
@@ -55,7 +55,7 @@ a = \int_{\mathbb{R}} F(x) ~ \mathrm{d} x \geqslant \int_{[X, X + 2a / c + 1]} F
 \begin{equation*}
 0 = c = \lim_{x\to\infty} F(x) = \int_{\mathbb{R}} f(x) ~ \mathrm{d} x. \score{2}
 \end{equation*}
-由勒贝格积分的唯一性知, $f(x)$ 几乎处处等于 $0.$
+由勒贝格积分的唯一性知, $f(x)$ 几乎处处等于 $0.$ \score{1}
 \end{solution}
 
 
@@ -316,7 +316,7 @@ m (f(G_0)) = \sum_{n = 1}^\infty m (f(I_n)) = \sum_{n = 1}^\infty m (I_n) = m (G
 m (f (P_0)) = m ([0, 2]) - m (f (G_0)) = 2 - 1 = 1.
 \]
 于是可以从正测度集 $f (P_0)$ 中取出不可测集 $B_0$, 并令 $B = g (B_0) = f^{-1} (B_0) \subset* P_0$.
-由于 $P_0$ 是零测集, 所以它的子集 $B$ 也是零测集, 从而是可测集. 而 $g^{-1} (B) = B_0$ 不可测.
+由于 $P_0$ 是零测集, 所以它的子集 $B$ 也是零测集, 从而是可测集. 而 $g^{-1} (B) = B_0$ 不可测. \score{4}
 
 \item 任取 $[0, 1]$ 区间内的不可测集 $E$, 假设 $A := g^{-1} (E) = f (E)$ 可测. 由于 Cantor 函数 $\Phi$
 在 $[0, 1]$ 上为增函数, 所以对于任意 $x_1 < x_2 \in [0, 1]$, 有
@@ -327,7 +327,7 @@ f(x_2) - f(x_1) = \Phi(x_2) - \Phi(x_1) + x_2 - x_1 \geqslant x_2 - x_1 > 0.
 \[
 g(y_2) - g(y_1) \leqslant y_2 - y_1.
 \]
-这说明映射 $g$ 满足 Lipschitz 条件, 其中 Lipschitz 常数 $L = 1$.
+这说明映射 $g$ 满足 Lipschitz 条件, 其中 Lipschitz 常数 $L = 1$. \score{2}
 
 接下来证明满足 Lipschitz 条件的映射 $h$ 将零测集映为零测集. 设 $M \subset* \mathbb{R}$ 是零测集, 则对任意 $\varepsilon > 0$, 开区间列 $\{ I_n \}$ 覆盖 $M$,
 且有
@@ -336,9 +336,9 @@ g(y_2) - g(y_1) \leqslant y_2 - y_1.
 \]
 由于映射 $h$ 满足 Lipschitz 条件, 假设其 Lipschitz 常数为 $L,$ 那么对任意区间 $I_n$, 有 $m (h(I_n)) \leqslant L \cdot m (I_n).$ 于是有
 \[
-m (h(M)) \leqslant m \left( \bigcup_{n = 1}^\infty h(I_n) \right) \leqslant \sum_{n = 1}^\infty m (h(I_n)) \leqslant \sum_{n = 1}^\infty L \cdot m (I_n) < \varepsilon L.
+m^* (h(M)) \leqslant m \left( \bigcup_{n = 1}^\infty h(I_n) \right) \leqslant \sum_{n = 1}^\infty m (h(I_n)) \leqslant \sum_{n = 1}^\infty L \cdot m (I_n) < \varepsilon L.
 \]
-由于 $\varepsilon > 0$ 任意, 故 $m (h(M)) = 0$, 即映射 $h$ 将零测集映为零测集.
+由于 $\varepsilon > 0$ 任意, 故 $m^* (h(M)) = 0$, 即映射 $h$ 将零测集映为零测集. \score{2}
 
 \item 用反证法. 任取 $[0, 1]$ 区间内的不可测集 $E$, 假设 $A := g^{-1} (E) = f (E)$ 可测. 取 $K \subset* A$ 为 $A$ 的等测核,
 即 $K$ 为一个 $F_{\sigma}$ 集, 且满足 $m A = m K$. 记
@@ -351,7 +351,7 @@ E = g(A) = g(K \cup* Z) = g(K) \cup* g(Z).
 \]
 由于 $f$ 为连续映射, 而且 $K$ 为 Borel 集 ($F_{\sigma}$ 集), 于是 $g(K) = f^{-1}(K)$ 也是 Borel 集,
 从而可测. 又由于 $Z$ 为零测集, 所以由上面已经证明的结论知 $g(Z)$ 也是零测集, 因此 $E$ 可测,
-这与 $E$ 为不可测集的假设矛盾. 综上所述, $g^{-1}$ 映不可测集为不可测集.
+这与 $E$ 为不可测集的假设矛盾. 综上所述, $g^{-1}$ 映不可测集为不可测集. \score{2}
 \end{enumerate}
 \end{solution}
 

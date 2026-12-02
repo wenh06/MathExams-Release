@@ -45,13 +45,17 @@ f(1), & x = 1.
 任取 $x_0 \in G,$ 考虑
 \begin{equation*}
 \begin{aligned}
-\alpha & = \inf \{ x \in G ~ : ~ (x, x_0) \subset* G \}, \\
-\beta & = \sup \{ y \in G ~ : ~ (x_0, y) \subset* G \}.
+\alpha_{x_0} & = \inf \{ x \in G ~ : ~ (x, x_0) \subset* G \}, \\
+\beta_{x_0} & = \sup \{ y \in G ~ : ~ (x_0, y) \subset* G \}.
 \end{aligned} \score{2}
 \end{equation*}
-由于 $G$ 是开集, $x_0$ 是内点, 以上集合非空, 从而 $\alpha, \beta$ 都是良定义的. \score{2}
-容易证明 $(\alpha, \beta) \subset* G,$ 于是 $G$ 可表示为这样的开区间之并, 并且这些开区间互不相交. \score{2}
-从每一个这样的开区间中取一个有理数, 那么得到了这些开区间之集到有理数集的一个单射, 从而这些开区间至多可列. \score{2}
+由于 $G$ 是开集, $x_0$ 是内点, 故存在 $\eta > 0$ 使得 $(x_0 - \eta, x_0 + \eta) \subset* G,$ 于是上述两个集合分别包含 $x_0 - \eta$ 与 $x_0 + \eta,$ 非空; 又 $G$ 有界, 故 $\alpha_{x_0}, \beta_{x_0}$ 都是有限实数, 良定义. \score{2}
+
+第一步, 证明 $(\alpha_{x_0}, \beta_{x_0}) \subset* G$ 且 $\alpha_{x_0}, \beta_{x_0} \notin G.$ 任取 $y \in (\alpha_{x_0}, x_0),$ 由下确界的定义, 存在 $x' \in G$ 使得 $x' < y$ 且 $(x', x_0) \subset* G,$ 从而 $y \in (x', x_0) \subset* G$; 同理, 任取 $y \in (x_0, \beta_{x_0}),$ 存在 $y' \in G$ 使得 $y < y'$ 且 $(x_0, y') \subset* G,$ 从而 $y \in (x_0, y') \subset* G.$ 故 $(\alpha_{x_0}, \beta_{x_0}) \subset* G.$ 又若 $\alpha_{x_0} \in G,$ 则由 $G$ 是开集, 存在 $\eta_1 > 0$ 使得 $(\alpha_{x_0} - \eta_1, \alpha_{x_0} + \eta_1) \subset* G,$ 结合 $(\alpha_{x_0}, x_0) \subset* G$ 得 $(\alpha_{x_0} - \eta_1, x_0) \subset* G,$ 即 $\alpha_{x_0} - \eta_1$ 属于下确界对应的集合, 这与 $\alpha_{x_0}$ 为其下确界矛盾, 故 $\alpha_{x_0} \notin G$; 同理 $\beta_{x_0} \notin G.$
+
+第二步, 证明 $G = \bigcup\limits_{x_0 \in G} (\alpha_{x_0}, \beta_{x_0}),$ 且诸区间 $(\alpha_{x_0}, \beta_{x_0})$ 或者相同, 或者互不相交. 包含关系 ``$\supset*$'' 由第一步即得; 反之, 任取 $x \in G,$ 则 $x \in (\alpha_x, \beta_x),$ 故 $G \subset* \bigcup\limits_{x_0 \in G} (\alpha_{x_0}, \beta_{x_0}).$ 设 $(\alpha_{x_0}, \beta_{x_0}) \cap* (\alpha_{x_1}, \beta_{x_1}) \neq \emptyset,$ 则 $J := (\alpha_{x_0}, \beta_{x_0}) \cup* (\alpha_{x_1}, \beta_{x_1})$ 是一个含于 $G$ 的开区间, 记 $J = (\alpha', \beta'),$ 其中 $\alpha' = \min \{ \alpha_{x_0}, \alpha_{x_1} \},$ $\beta' = \max \{ \beta_{x_0}, \beta_{x_1} \}.$ 由 $x_i \in J$ ($i = 0, 1$) 及 $J \subset* G$ 知 $(\alpha', x_i) \subset* G$ 且 $(x_i, \beta') \subset* G,$ 结合下确界、上确界的定义得 $\alpha_{x_i} \leqslant \alpha'$ 且 $\beta_{x_i} \geqslant \beta'$; 又 $\alpha'$ 与 $\beta'$ 分别等于某个 $\alpha_{x_i}$ 与某个 $\beta_{x_j},$ 故 $\alpha_{x_0} = \alpha_{x_1} = \alpha'$ 且 $\beta_{x_0} = \beta_{x_1} = \beta',$ 即两个区间重合. \score{2}
+
+于是 $G$ 是一族两两互不相交的非空开区间之并. 在每个区间中取定一个有理数, 由区间两两不交, 不同的区间取到不同的有理数, 这给出了区间族到 $\mathbb{Q}$ 的一个单射, 故区间族至多可列; 将这些互不相同的区间记为 $(\alpha_k, \beta_k),$ 便得结构表示 $G = \bigcup\limits_{k} (\alpha_k, \beta_k).$ \score{2}
 \end{solution}
 
 
@@ -135,7 +139,7 @@ f(x) = \dfrac{\rho(x, F_1)}{\rho(x, F_1) + \rho(x, F_2)}, ~~ x \in \mathbb{R}^n 
 & 0 \leqslant g(x) \leqslant 1, ~ \forall ~ x \in \mathbb{R}^n; \\
 & \text{$g(x)$ 在 $F_2$ 上取值恒等于 $0,$ 在 $F_3$ 上取值恒等于 $1.$}
 \end{align*}
-考虑 $F_1$ 与 $F_2 \cup* F_3,$ 由已知条件, 他们是 $\mathbb{R}^n$ 中两个不交的非空闭集, 那么再次利用第 (2) 问, 存在 $\mathbb{R}^n$ 上的连续函数 $h(x),$ 满足
+考虑 $F_1$ 与 $F_2 \cup* F_3,$ 由已知条件, 它们是 $\mathbb{R}^n$ 中两个不交的非空闭集, 那么再次利用第 (2) 问, 存在 $\mathbb{R}^n$ 上的连续函数 $h(x),$ 满足
 \begin{align*}
 & 0 \leqslant h(x) \leqslant 1, ~ \forall ~ x \in \mathbb{R}^n; \\
 & \text{$h(x)$ 在 $F_1$ 上取值恒等于 $0,$ 在 $F_2 \cup* F_3$ 上取值恒等于 $1.$}
@@ -178,27 +182,36 @@ f(x) = \dfrac{\rho(x, F_1\cup* F_2) + \rho(x, F_1\cup* F_3)}{\rho(x, F_1\cup* F_
 
 \item $f(Z)$ 必然也是零测集. \score{2}
 原因如下: \score{2}
-对任意给定的 $\varepsilon > 0,$ 令 $\delta$ 为以上定义中 (由 $\varepsilon/2$ 以及 $f$ 确定) 的常数. 由 (外) 测度定义, 可以找到开集 $Z \subset* \displaystyle G = \bigcup_{n=1}^{\infty} (a_n, b_n) \subset* [a, b]$ 使得 $m G < \delta,$ 其中 $(a_n, b_n)$ 是开集 $G$ 的构成区间. 有
+对任意给定的 $\varepsilon > 0,$ 令 $\delta$ 为以上定义中 (由 $\varepsilon/2$ 以及 $f$ 确定) 的常数. 记 $Z' = Z \cap* (a, b),$ 那么
 \begin{equation*}
-f(Z) \subset* f(G) = f \left( \bigcup_{n=1}^{\infty} (a_n, b_n) \right) \subset* f \left( \bigcup_{n=1}^{\infty} [a_n, b_n] \right) = \bigcup_{n=1}^{\infty} f ( [a_n, b_n] ).
+f(Z) \subset* f(Z') \cup* f \left( Z \cap* \{a, b\} \right),
+\end{equation*}
+其中 $f \left( Z \cap* \{a, b\} \right)$ 至多包含两个点, 因而是零测集, 故只需证明 $m^* \left( f(Z') \right) = 0.$
+由 (外) 测度定义, 存在开集 $G' \supset* Z'$ 使得 $m G' < \delta$; 令 $G = G' \cap* (a, b),$ 则 $G$ 是含于 $(a, b)$ 的开集, 满足 $Z' \subset* G$ 且 $m G \leqslant m G' < \delta.$ 将 $G$ 写成其构成区间之并 $\displaystyle G = \bigcup_{n=1}^{\infty} (a_n, b_n) \subset* (a, b).$ 有
+\begin{equation*}
+f(Z') \subset* f(G) = f \left( \bigcup_{n=1}^{\infty} (a_n, b_n) \right) \subset* f \left( \bigcup_{n=1}^{\infty} [a_n, b_n] \right) = \bigcup_{n=1}^{\infty} f ( [a_n, b_n] ).
 \end{equation*}
 由外测度的单调性以及次可加性, 相应地有关于外测度的不等式
 \begin{equation*}
-m^* (f(Z)) \leqslant \sum_{n=1}^{\infty} m^* (f ( [a_n, b_n] ))
+m^* \left( f(Z') \right) \leqslant \sum_{n=1}^{\infty} m^* (f ( [a_n, b_n] )).
 \end{equation*}
 由闭区间上连续函数的最大最小值定理, 存在 $c_{n, min}, c_{n, max} \in [a_n, b_n],$ 使得
-\[f ( [a_n, b_n] ) = [f(c_{n, min}), f(c_{n, max})],\]
+\[f ( [a_n, b_n] ) = \left[ f(c_{n, min}), f(c_{n, max}) \right],\]
 从而知 $f ( [a_n, b_n] )$ 实际是可测集.
 
-记 $I_n = [a_n, b_n],$ $J_n$ 为以 $c_{n, min}, c_{n, max}$ 为端点的闭区间, 那么 $J_n \subset* I_n.$ 由于 $\{I_n\}_{n \in \mathbb{N}}$ 互不相交, 所以对任意 $n \in \mathbb{N},$ $J_1, \dots, J_n$ 构成 $n$ 个互不交叠的闭区间, 并且满足
-\[m \left( \bigcup_{k=1}^n J_k \right) \leqslant m \left( \bigcup_{k=1}^n I_k \right) \leqslant m \left( \bigcup_{k=1}^{\infty} I_k \right) = m G \leqslant \delta,\]
-由 $f$ 的绝对连续性, 有
+记 $I_n = [a_n, b_n],$ $J_n$ 为以 $c_{n, min}, c_{n, max}$ 为端点的闭区间, 那么 $J_n \subset* I_n.$ 由于 $\{I_n\}_{n \in \mathbb{N}}$ 互不相叠, 所以对任意 $n \in \mathbb{N},$ $J_1, \dots, J_n$ 构成 $n$ 个互不交叠的闭区间, 并且满足
+\[m \left( \bigcup_{k=1}^n J_k \right) \leqslant m \left( \bigcup_{k=1}^n I_k \right) \leqslant m \left( \bigcup_{k=1}^{\infty} I_k \right) = m G < \delta,\]
+由 $f$ 的绝对连续性 (应用于闭区间 $J_1, \dots, J_n$), 有
 \[
-\varepsilon/2 > \sum_{k=1}^n (f(c_{k, max}) - f(c_{k, mmin})) = \sum_{k=1}^n m (f ( [a_k, b_k] )).
+\varepsilon/2 > \sum_{k=1}^n \left\lvert f(c_{k, max}) - f(c_{k, min}) \right\rvert = \sum_{k=1}^n m \left( f ( [a_k, b_k] ) \right).
 \]
 由 $n$ 的任意性 (或者说令 $n \to \infty$) 有
-\[\varepsilon > \varepsilon / 2 \geqslant \sum_{k=1}^{\infty} m (f ( [a_k, b_k] )) \geqslant m^* (f(Z)) \geqslant 0.\]
-由 $\varepsilon$ 的任意性, 得 $0 = m^* (f(Z)) = m (f(Z)),$ 即 $f(Z)$ 是零测集.
+\[\varepsilon / 2 \geqslant \sum_{k=1}^{\infty} m \left( f ( [a_k, b_k] ) \right) \geqslant m^* \left( f(Z') \right) \geqslant 0,\]
+故 $m^* \left( f(Z') \right) = 0.$ 最后由外测度的次可加性,
+\[
+m^* (f(Z)) \leqslant m^* \left( f(Z') \right) + m^* \left( f \left( Z \cap* \{a, b\} \right) \right) = 0,
+\]
+即 $f(Z)$ 是零测集.
 \end{enumerate}
 \end{solution}
 
@@ -252,6 +265,16 @@ f \in L^q, \quad f \not\in L^p,
 g \in L^p, \quad g \not\in L^q,
 \]
 从而有 $L^q \not\subset* L^p.$
+
+注意第一个反例对 $q = \infty$ 依然有效 (此时 $f$ 有界, 故 $f \in L^\infty$), 但第二个反例失效: $x^{-1/q}$ 在 $q = \infty$ 时没有意义, 相应的自然候选 $\chi_{(0,1)}$ 属于 $L^\infty.$ 当 $q = \infty$ 时改取
+\[
+g_{\infty}(x) = \ln \dfrac{1}{x} \cdot \chi_{(0, \frac{1}{2})}(x),
+\]
+一方面 $g_{\infty}$ 在 $(0, \frac{1}{2})$ 上无界, 故 $g_{\infty} \not\in L^{\infty},$ 即仍有 $L^{\infty} \not\subset* L^{p};$ 另一方面, 对任意 $1 \leqslant p < \infty,$ 令 $t = \ln \frac{1}{x}$ 得
+\[
+\int_0^{\frac{1}{2}} \left\lvert \ln \dfrac{1}{x} \right\rvert^p \mathrm{d} x = \int_{\ln 2}^{\infty} t^p e^{-t} \mathrm{d} t < \infty,
+\]
+即 $g_{\infty} \in L^p.$
 \end{solution}
 
 \begin{question}[points = 10]
@@ -277,7 +300,7 @@ $\{ f_n \}$ 依范数收敛于 $f$ 指的是:
 \lim\limits_{n\to\infty} \lVert f_n - f \rVert_p = \lim\limits_{n\to\infty} \left(\int_E \lvert f_n - f \rvert^p ~ \mathrm{d} m \right)^{1/p} = 0. \score{3}
 \end{equation*}
 
-依范数收敛的概念包含了依测度收敛, 即若$\{ f_n \}$ 依范数收敛于 $f,$ 则必然有 $\{ f_n \}$ 依测度收敛于 $f$. \score{2}
+依范数收敛强于依测度收敛: 若$\{ f_n \}$ 依范数收敛于 $f,$ 则必然有 $\{ f_n \}$ 依测度收敛于 $f.$ 按本题括号中的约定 (``概念 $A$ 包含概念 $B$'' 指相应的全体满足 $A \supset* B$), 这也就是: 依测度收敛的函数列全体 $\supset*$ 依范数收敛的函数列全体. \score{2}
 
 证明如下: 对任意 $\varepsilon > 0$ 有
 
@@ -391,7 +414,7 @@ m E_0 \leqslant m (A_1 \cup* A_2) \leqslant m A_1 + m A_2 = m^* E + m^* (E_0 \se
 \begin{equation*}
 m E_0 = m (A_1 \cup* A_2) = m A_1 + m A_2. \score{2}
 \end{equation*}
-由 $m (A_1 \cup* A_2) = m A_1 + m A_2,$ 以及他们测度都有限知 $m (A_1 \cap* A_2) = 0,$ 即 $A_1 \cap* A_2$ 是零测度集. 又由 $m E_0 = m (A_1 \cup* A_2)$ 以及 $E_0 \subset* A_1 \cup* A_2$ 有 $A_1 \cup* A_2 = E_0 \cup* F,$
+由 $m (A_1 \cup* A_2) = m A_1 + m A_2,$ 以及它们测度都有限知 $m (A_1 \cap* A_2) = 0,$ 即 $A_1 \cap* A_2$ 是零测度集. 又由 $m E_0 = m (A_1 \cup* A_2)$ 以及 $E_0 \subset* A_1 \cup* A_2$ 有 $A_1 \cup* A_2 = E_0 \cup* F,$
 其中 $F = (A_1 \cup* A_2) \setminus E_0$ 为零测度集. 于是,
 \begin{equation*}
 A_1 \setminus E \subset* ((A_1 \cup* A_2) \setminus E_0) \cup* (A_1 \cap* A_2)

@@ -10,7 +10,7 @@
 
 
 \section{%
-  证明题：本题共 2 小题，第1题 7 分，第 2 题 8 分，共 15 分。请写出证明详细过程。
+  证明题：本题共 2 小题，第 1 题 7 分，第 2 题 8 分，共 15 分。请写出证明详细过程。
 }
 
 % \noindent\scoringbox
@@ -24,7 +24,7 @@
 \[\begin{aligned}
 (A \triangle B) \cap* C & = ((A \setminus B) \cup* (B \setminus A)) \cap* C = ((A \setminus B) \cap* C) \cup* ((B \setminus A) \cap* C) \\
 & = ((A \cap* C) \setminus (B \cap* C)) \cup* ((B \cap* C) \setminus (A \cap* C)) = (A \cap* C) \triangle (B \cap* C).
-\end{aligned}\]
+\end{aligned} \score{7}\]
 
 也可以通过集合元素来证明相互包含关系.
 \end{solution}
@@ -34,19 +34,19 @@
 \end{question}
 
 \begin{solution}
-设 \(E_1, E_2, \cdots\) 是可列多个零测集, 令 \(E = \bigcup\limits_{n=1}^{\infty} E_n\), 对任意 \(\varepsilon > 0\), 由 \(E_n\) 是零测集, 存在开集 \(G_n \supset* E_n\), 使得 \(m G_n < \dfrac{\varepsilon}{2^n}\). 于是由外测度的单调性以及次可加性, 有
+设 \(E_1, E_2, \cdots\) 是可列多个零测集, 令 \(E = \bigcup\limits_{n=1}^{\infty} E_n\), 对任意 \(\varepsilon > 0\), 由 \(E_n\) 是零测集, 存在开集 \(G_n \supset* E_n\), 使得 \(m G_n < \dfrac{\varepsilon}{2^n}\). \score{4} 于是由外测度的单调性以及次可加性, 有
 \[m^* E = m^* \left( \bigcup\limits_{n=1}^{\infty} E_n \right) \leqslant m^* \left( \bigcup\limits_{n=1}^{\infty} G_n \right) \leqslant \sum\limits_{n=1}^{\infty} m^* G_n = \sum\limits_{n=1}^{\infty} m G_n < \varepsilon.\]
-由 \(\varepsilon\) 的任意性, 知 \(E\) 是零测集.
+由 \(\varepsilon\) 的任意性, 知 \(E\) 是零测集. \score{4}
 
 或者直接由外测度的次可加性得到结论:
 \[m^* E \leqslant \sum\limits_{n=1}^{\infty} m^* E_n = 0.\]
 
-或者先由每个\(E_n\)是零测集（可测集）得到他们的并集\(E\)是可测集, 然后由测度的次可加性得到结论:
+或者先由每个\(E_n\)是零测集（可测集）得到它们的并集\(E\)是可测集, 然后由测度的次可加性得到结论:
 \[m E \leqslant \sum\limits_{n=1}^{\infty} m E_n = 0.\]
 \end{solution}
 
 
-\section{简答题：本题共 2 小题, 第 1 题 15 分，第 2 题 10 分，共 25 分。}
+\section{简答题：本题共 2 小题，第 1 题 15 分，第 2 题 10 分，共 25 分。}
 
 \examsetup{
   question/index = 1
@@ -71,29 +71,29 @@
 \begin{quote}
 充分性: \score{4}
 取 \(A = (a, b)\), 那么由卡拉泰奥多里条件有
-\[b - a = m^* E + m^* \mathscr{C} E.\]
-另一方面, 对一般的有界集 \(E\), 有 \(m_* E + m^* \mathscr{C} E = b - a\), 于是 \(m^* E = m_* E\), 即 \(E\) 可测.
+\[b - a = m^* E + m^* \left( (a, b) \setminus E \right).\]
+另一方面, 对一般的有界集 \(E\), 有 \(m_* E + m^* \left( (a, b) \setminus E \right) = b - a\), 于是 \(m^* E = m_* E\), 即 \(E\) 可测.
 
 必要性: \score{4}
 设 \(E\) 可测, 由外测度的次可加性, 对任意 \(A \subset* \mathbb{R}\), 有
 \begin{equation}
-\label{eq:cau-real-analysis-exam2024-caratheodory-1}
+\label{eq:cau-real-analysis-exam2023-caratheodory-1}
 m^* A \leqslant m^*(A \cap* E) + m^*(A \cap* \mathscr{C} E).
 \end{equation}
 
-另一方面, 由外测度定义, 对任意 \(\varepsilon > 0\), 存在开集 \(G \supset* A\), 使得 \(m^* G < m^* A + \varepsilon\). 此时有
+若 \(m^* A = \infty,\) 则由式 \eqref{eq:cau-real-analysis-exam2023-caratheodory-1} 知 \(m^*(A \cap* E) + m^*(A \cap* \mathscr{C} E) \geqslant m^* A = \infty,\) 待证等式两端都是 \(\infty\), 已经成立; 以下设 \(m^* A < \infty.\) 另一方面, 由外测度定义, 对任意 \(\varepsilon > 0\), 存在开集 \(G \supset* A\), 使得 \(m^* G < m^* A + \varepsilon\). 此时有
 \[G \cap* E \supset* A \cap* E, ~ G \cap* \mathscr{C} E \supset* A \cap* \mathscr{C} E,\]
 于是由外测度的单调性, 有
 \[m^* (A \cap* E) \leqslant m^* (G \cap* E), ~ m^* (A \cap* \mathscr{C} E) \leqslant m^* (G \cap* \mathscr{C} E),\]
 进而有
 \[m^* (A \cap* E) + m^* (A \cap* \mathscr{C} E) \leqslant m^* (G \cap* E) + m^* (G \cap* \mathscr{C} E) = m^* G < m^* A + \varepsilon,\]
-上式中的等号是由于开集的可测性. 由 \(\varepsilon\) 的任意性, 有
+上式中的等号: 由 \(E\) 可测知 \(\mathscr{C} E\) 可测, 从而 \(G \cap* E\) 与 \(G \cap* \mathscr{C} E\) 都可测, 它们互不相交且并为 \(G\), 由测度的可加性即得. 由 \(\varepsilon\) 的任意性, 有
 \begin{equation}
-\label{eq:cau-real-analysis-exam2024-caratheodory-2}
+\label{eq:cau-real-analysis-exam2023-caratheodory-2}
 m^* (A \cap* E) + m^* (A \cap* \mathscr{C} E) \leqslant m^* A.
 \end{equation}
 
-由 \eqref{eq:cau-real-analysis-exam2024-caratheodory-1} 和 \eqref{eq:cau-real-analysis-exam2024-caratheodory-2}, 知满足卡拉泰奥多里条件成立.
+由 \eqref{eq:cau-real-analysis-exam2023-caratheodory-1} 和 \eqref{eq:cau-real-analysis-exam2023-caratheodory-2}, 知满足卡拉泰奥多里条件成立.
 \end{quote}
 \end{solution}
 
@@ -122,19 +122,19 @@ Vitali 覆盖引理是证明变上限积分及其微分相关结论的有力工�
 
 \begin{quote}
 设 \(E \subset* \mathbb{R}\) 有界, \(\mathscr{M}\) 是 \(E\) 的一个 Vitali 覆盖, 则可从 \(\mathscr{M}\) 中选出至多可列个区间\(\{d_n\}_{n \in I}\), 其中 \(I\) 是某个至多可列的指标集合, 使得
-\[m \left( E \setminus \bigcup\limits_{n \in I} d_n \right) = 0, ~ d_n \cap* d_{n'} = \emptyset, ~ n \neq n'.\]
+\[m^* \left( E \setminus \bigcup\limits_{n \in I} d_n \right) = 0, ~ d_n \cap* d_{n'} = \emptyset, ~ n \neq n'.\]
 \end{quote}
 
 \(E\) 有界时的 Vitali 覆盖引理也可叙述为:
 
 \begin{quote}
 设 \(E \subset* \mathbb{R}\) 有界, \(\mathscr{M}\) 是 \(E\) 的一个 Vitali 覆盖, 那么对任意的 \(\varepsilon > 0\), 可从 \(\mathscr{M}\) 中选出有限个区间 \(d_1, d_2, \cdots, d_n\), 使得
-\[m \left( E \setminus \bigcup\limits_{i=1}^n d_i \right) < \varepsilon, ~ d_i \cap* d_j = \emptyset, ~ i \neq j.\]
+\[m^* \left( E \setminus \bigcup\limits_{i=1}^n d_i \right) < \varepsilon, ~ d_i \cap* d_j = \emptyset, ~ i \neq j.\]
 \end{quote}
 \end{solution}
 
 
-\section{解答题：本题共 4 小题, 每小题 10 分, 共 40 分。请写出具体解题步骤。}
+\section{解答题：本题共 4 小题，每小题 10 分，共 40 分。请写出具体解题步骤。}
 
 \examsetup{
   question/index = 1
@@ -155,25 +155,22 @@ Vitali 覆盖引理是证明变上限积分及其微分相关结论的有力工�
 \item 假设 \(\rho(F_1, F_2) = 0\), 那么对任意 \(n \in \mathbb{N}\), 总存在 \(x_n \in F_1, y_n \in F_2\), 使得
 
 \begin{equation}
-\label{eq:cau-real-analysis-exam2024-3-1}
+\label{eq:cau-real-analysis-exam2023-3-1}
 \lvert x_n - y_n \rvert < \rho(F_1, F_2) + \dfrac{1}{n} = \dfrac{1}{n}.
 \end{equation}
 
-由于 \(F_1, F_2\) 都是有界集, 所以 \(\{x_n\}, \{y_n\}\) 都是有界数列, 故存在收敛子列 \(\{x_{n_k}\}, \{y_{n_k}\}\), 即 \(x_{n_k} \to x, y_{n_k} \to y\), 当 \(k \to \infty\). 由于 \(F_1, F_2\) 都是闭集, 所以 \(x \in F_1, y \in F_2\), 且有
+由于 \(F_1, F_2\) 都是有界集, 所以 \(\{x_n\}, \{y_n\}\) 都是有界数列. 先取 \(\{x_n\}\) 的收敛子列 \(\{x_{n_k}\}\), 设 \(x_{n_k} \to x\) (\(k \to \infty\)); 再对有界数列 \(\{y_{n_k}\}\) 取收敛子列 \(\{y_{n_{k_j}}\}\), 设 \(y_{n_{k_j}} \to y\) (\(j \to \infty\)), 此时仍有 \(x_{n_{k_j}} \to x\). 由于 \(F_1, F_2\) 都是闭集, 所以 \(x \in F_1, y \in F_2\), 且有
 \begin{equation}
-\label{eq:cau-real-analysis-exam2024-3-2}
-\lvert x - y \rvert = \lim\limits_{k\to\infty} \lvert x_{n_k} - y_{n_k} \rvert = 0,
+\label{eq:cau-real-analysis-exam2023-3-2}
+\lvert x - y \rvert = \lim\limits_{j\to\infty} \lvert x_{n_{k_j}} - y_{n_{k_j}} \rvert = 0,
 \end{equation}
-从而有 \(x = y,\) 这与 \(F_1 \cap* F_2 = \emptyset\) 矛盾, 故 \(\rho(F_1, F_2) > 0\).
-
-也可以直接由 \(F_1 \cap* F_2 = \emptyset\) 得 \(x \neq y\), 从而    \(\lvert x - y \rvert > 0\). 再由 \eqref{eq:cau-real-analysis-exam2024-3-1} 和 \eqref{eq:cau-real-analysis-exam2024-3-2} 得
-\[0 < \lvert x - y \rvert = \lim\limits_{k\to\infty} \lvert x_{n_k} - y_{n_k} \rvert = \rho(F_1, F_2).\]
+从而有 \(x = y,\) 这与 \(F_1 \cap* F_2 = \emptyset\) 矛盾, 故 \(\rho(F_1, F_2) > 0\). \score{5}
 \item 由 (1) 知 \(\rho(F_1, F_2) > 0\), 于是取 \(r = \dfrac{\rho(F_1, F_2)}{3}\), 并令
 \[
 G_1 = \bigcup\limits_{x\in F_1} B(x, r), ~ G_2 = \bigcup\limits_{x\in F_2} B(x, r),
 \]
 其中 \(B(x, r)\) 表示以 \(x\) 为中心, \(r\) 为半径的开球（开区间）. 以上都是开集的并, 所以 \(G_1, G_2\) 都是开集, 并且满足
-\[G_1 \cap* G_2 = \emptyset, ~ F_1 \subset* G_1, ~ F_2 \subset* G_2.\]
+\[G_1 \cap* G_2 = \emptyset, ~ F_1 \subset* G_1, ~ F_2 \subset* G_2.\] \score{5}
 \end{enumerate}
 \end{solution}
 
@@ -191,7 +188,7 @@ G_1 = \bigcup\limits_{x\in F_1} B(x, r), ~ G_2 = \bigcup\limits_{x\in F_2} B(x, 
 \begin{quote}
 任取实数 \(r \in \mathbb{R}\), 由于 \(D\) 是 \(\mathbb{R}\) 中稠密集, 所以存在 \(D\) 中点列 \(\{\alpha_k\}_{k \in \mathbb{N}}\) 使得 \(\alpha_k > r\), 且 \(\displaystyle \lim_{k \to \infty} \alpha_k = r\). 那么可以断言有 (断言3分, 断言的证明2分)
 \[E(f > r) = \bigcup_{k \in \mathbb{N}} E(f > \alpha_k).\]
-首先, 由于 \(\alpha_k > r,\) 所以 \(E(f > r) \supset* E(f > \alpha_k)\), 从而知上式左边包含右边. 另一方面, \(\forall ~ x \in E(f > r)\), 有 \(f(x) > r,\) 所以存在 \(k_0 \in \mathbb{N}\) 使得 \(f(x) \geqslant \alpha_{k_0} \geqslant r,\) 从而 \(x \in E(f > \alpha_{k_0}),\) 所以上式右边包含左边.
+首先, 由于 \(\alpha_k > r,\) 所以 \(E(f > r) \supset* E(f > \alpha_k)\), 从而知上式左边包含右边. 另一方面, \(\forall ~ x \in E(f > r)\), 有 \(f(x) > r,\) 由 \(\alpha_k \to r\) 且 \(\alpha_k > r\) 知存在 \(k_0 \in \mathbb{N}\) 使得 \(\alpha_{k_0} < f(x),\) 从而 \(x \in E(f > \alpha_{k_0}),\) 所以上式右边包含左边.
 
 由于 \(E(f > \alpha_k)\) 都是可测集, 所以 \(E(f > r)\) 也是可测集, 这说明 \(f\) 是可测函数.
 \end{quote}
@@ -244,13 +241,13 @@ f_n(x) = \chi_{\left[ \dfrac{i}{2^k}, \dfrac{i+1}{2^k} \right]}(x) = \begin{case
 \item \(f_n\) 的积分都有定义, 且
 \(\displaystyle \int_E f_1 \mathrm{d} m > - \infty\);
 \item 存在可积函数\(g\)使得\(\lvert f_n \rvert \leqslant g, n \in \mathbb{N}\);
-\item 存在可积函数\(g\)使得\(g \geqslant f_n, n \in \mathbb{N}\);
+\item 存在可积函数\(g\)使得\(g \leqslant f_n, n \in \mathbb{N}\);
 \item \(\cdots\cdots\)
 \end{itemize}
 \end{solution}
 
 
-\section{证明题：本题共 2 小题, 每题 10 分，共 20 分。请写出详细证明过程。}
+\section{证明题：本题共 2 小题，每题 10 分，共 20 分。请写出详细证明过程。}
 
 \examsetup{
   question/index = 1
@@ -295,17 +292,17 @@ f_n(x) = \chi_{\left[ \dfrac{i}{2^k}, \dfrac{i+1}{2^k} \right]}(x) = \begin{case
 
 对于\(p_2 = \infty\) 的情况: \score{1}
 
-设 \(f \in L^\infty\), 那么存在 \(M \geqslant 0\) 使得 \(\lvert f(x) \rvert \leqslant M\), \(a.e. x \in E\), 令 \(Z = E(\lvert f \rvert \geqslant M)\), 那么 \(Z\) 是零测集, 且
+设 \(f \in L^\infty\), 那么存在 \(M \geqslant 0\) 使得 \(\lvert f(x) \rvert \leqslant M\), \(a.e. x \in E\), 即 \(Z = E(\lvert f \rvert > M)\) 是零测集; 而在 \(E \setminus Z\) 上 \(\lvert f \rvert \leqslant M\). 于是
 \[\begin{aligned}
 \int_E \lvert f \rvert^{p_1} \mathrm{d} m & = \int_Z \lvert f \rvert^{p_1} \mathrm{d} m + \int_{E \setminus Z} \lvert f \rvert^{p_1} \mathrm{d} m \\
-& \leqslant 0 + \int_E \lvert f \rvert^{p_1} \mathrm{d} m \leqslant \int_E M^{p_1} \mathrm{d} m = M^{p_1} m E < \infty,
+& \leqslant 0 + \int_{E \setminus Z} M^{p_1} \mathrm{d} m \leqslant M^{p_1} m E < \infty,
 \end{aligned}\]
 所以 \(f \in L^{p_1}\), 从而 \(L^\infty \subset* L^{p_1}\).
 \end{enumerate}
 \end{solution}
 
 \begin{question}[points = 10]
-设$P_0$为 Cantor 三分集, 它是从$[0, 1]$区间归纳地构造得来的: 第1步从$[0, 1]$区间中去掉正中间长为$\dfrac{1}{3}$的开区间$\left( \dfrac{1}{3}, \dfrac{2}{3} \right),$ 得到两个闭区间$\left[ 0, \dfrac{1}{3} \right]$与$\left[ \dfrac{2}{3}, 1 \right];$ 此后的第$k + 1$步, 对上一步得到的个闭区间, 去掉每个闭区间正中间长为$\dfrac{1}{3^{k+1}}$的开区间. 最终我们得到的集合为 Cantor 三分集.
+设$P_0$为 Cantor 三分集, 它是从$[0, 1]$区间归纳地构造得来的: 第1步从$[0, 1]$区间中去掉正中间长为$\dfrac{1}{3}$的开区间$\left( \dfrac{1}{3}, \dfrac{2}{3} \right),$ 得到两个闭区间$\left[ 0, \dfrac{1}{3} \right]$与$\left[ \dfrac{2}{3}, 1 \right];$ 此后的第$k + 1$步, 对上一步得到的各闭区间, 去掉每个闭区间正中间长为$\dfrac{1}{3^{k+1}}$的开区间. 最终我们得到的集合为 Cantor 三分集.
 \begin{enumerate}
 \item 证明$P_0$是闭集, 不可列, 并且具有零测度.
 \item 已知$P_0$中的元素可以唯一地表示为$\displaystyle \sum\limits_{n=1}^{\infty} \dfrac{2a_n}{3^n}, a_n \in \{0, 1\},$ 定义函数
@@ -324,7 +321,7 @@ f_n(x) = \chi_{\left[ \dfrac{i}{2^k}, \dfrac{i+1}{2^k} \right]}(x) = \begin{case
 
 \begin{solution}
 \begin{enumerate}
-\item （ \(P_0\) 是闭集, 不可列, 具有零测度，这三个结论每个2分，全对5分 ）
+\item （ \(P_0\) 是闭集 2 分, 不可列 2 分, 具有零测度 1 分, 合计 5 分 ）
 
 记第 \(k\) 步得到的闭区间为 \(F_{k, 1}, F_{k, 2}, \cdots, F_{k, 2^k}\), 去掉的开区间为 \(G_{k, 1}, G_{k, 2}, \cdots, G_{k, 2^{k-1}}\), 那么有
 \[\begin{aligned}
@@ -333,26 +330,33 @@ G_0 & = \bigcup\limits_{k=1}^{\infty} \bigcup\limits_{i=1}^{2^{k-1}} G_{k, i}.
 \end{aligned}\]
 也就是说, \(P_0\) 是闭集的交, 或者说 \(P_0\) 是闭区间 \([0, 1]\) 中开集 \(G_0\) 的补集, 所以 \(P_0\) 是闭集.
 
-假设 \(P_0\) 是可列集, 那么 \(P_0\) 可以写成 \(P_0 = \{ x_1, x_2, \cdots \}\), 其中 \(x_i \in P_0\), \(i \in \mathbb{N}\). 对于 \(x_1\), 由于 \(F_{1, 1}, F_{1, 2}\) 是不交的闭区间, 所以 \(F_{1, 1}, F_{1, 2}\) 中有一个不包含 \(x_1\), 记为 \(I_1\). 从 \(I_1\) 去掉正中间长为 \(\dfrac{1}{3^2}\) 的开区间得到两个闭区间至少有一个不包含 \(x_2\), 记为 \(I_2\). 由此可以归纳地构造出一个闭区间套 \(I_1 \supset* I_2 \supset* \cdots\), 使得 \(x_n \notin I_n\), \(n \in \mathbb{N}\). 由闭区间套定理, 知存在唯一的点 \(x \in \bigcap\limits_{n=1}^{\infty} I_n\), 且 \(x_n \to x\), 当 \(n \to \infty\). 由于 \(x_n \in P_0\) 且 \(P_0\) 是闭集, 所以 \(x \in P_0\). 另一方面, 由于 \(x_n \notin I_n\), 所以 \(x \neq x_n\), \(n \in \mathbb{N}\), 这说明 \(x\) 不是 \(P_0\) 中的点, 这与 \(x \in P_0\) 矛盾, 所以 \(P_0\) 不是可列集.
+假设 \(P_0\) 是可列集, 那么 \(P_0\) 可以写成 \(P_0 = \{ x_1, x_2, \cdots \}\), 其中 \(x_i \in P_0\), \(i \in \mathbb{N}\). 对于 \(x_1\), 由于 \(F_{1, 1}, F_{1, 2}\) 是不交的闭区间, 所以 \(F_{1, 1}, F_{1, 2}\) 中有一个不包含 \(x_1\), 记为 \(I_1\). 从 \(I_1\) 去掉正中间长为 \(\dfrac{1}{3^2}\) 的开区间得到两个闭区间至少有一个不包含 \(x_2\), 记为 \(I_2\). 由此可以归纳地构造出一个闭区间套 \(I_1 \supset* I_2 \supset* \cdots\), 使得 \(x_n \notin I_n\), \(n \in \mathbb{N}\), 并且 \(\lvert I_{n+1} \rvert = \dfrac{1}{3} \lvert I_n \rvert\), 从而 \(\lvert I_n \rvert = 3^{-n} \to 0\). 由闭区间套定理, 知存在唯一的点 \(x \in \bigcap\limits_{n=1}^{\infty} I_n\). 由于 \(I_n\) 是第 \(n\) 步得到的闭区间之一, 即 \(I_n \subset* \bigcup\limits_{i=1}^{2^n} F_{n, i}\), 故 \(x \in \bigcap\limits_{n=1}^{\infty} \bigcup\limits_{i=1}^{2^n} F_{n, i} = P_0\). 另一方面, \(x \in I_n\) 而 \(x_n \notin I_n\), 所以 \(x \neq x_n\), \(n \in \mathbb{N}\), 即 \(x \notin \{x_1, x_2, \cdots\} = P_0\), 矛盾, 所以 \(P_0\) 不是可列集.
 
-很容易计算 \(G_0\) 的测度:
-\[m G_0 = m \left( \bigcup\limits_{k=1}^{\infty} \bigcup\limits_{i=1}^{2^{k-1}} G_{k, i} \right) \leqslant \sum\limits_{k=1}^{\infty} \sum\limits_{i=1}^{2^{k-1}} m G_{k, i} = \sum\limits_{k=1}^{\infty} 2^{k-1} \cdot \dfrac{1}{3^k} = \dfrac{1}{3} \sum\limits_{k=1}^{\infty} \left( \dfrac{2}{3} \right)^{k-1} = 1,\]
-所以 \(P_0\) 的测度为 \(m P_0 = m ([0, 1]) - m G_0 = 1 - 1 = 0\).
-\item ( \(\Phi\) 连续, 有几乎处处为0的导数, 但不是绝对连续函数, 这三个结论每个2分, 全对5分 )  \score{5}
+由于诸被挖去的开区间 \(G_{k, i}\) 两两不相交, 由测度的可数可加性,
+\[m G_0 = m \left( \bigcup\limits_{k=1}^{\infty} \bigcup\limits_{i=1}^{2^{k-1}} G_{k, i} \right) = \sum\limits_{k=1}^{\infty} \sum\limits_{i=1}^{2^{k-1}} m G_{k, i} = \sum\limits_{k=1}^{\infty} 2^{k-1} \cdot \dfrac{1}{3^k} = \dfrac{1}{3} \sum\limits_{k=1}^{\infty} \left( \dfrac{2}{3} \right)^{k-1} = 1,\]
+所以 \(P_0\) 的测度为 \(m P_0 = m ([0, 1]) - m G_0 = 1 - 1 = 0\). \score{5}
+\item ( \(\Phi\) 连续 2 分, 几乎处处导数为零 1 分, 不是绝对连续函数 2 分, 合计 5 分 )  \score{5}
 
 首先, 很容易观察到 Cantor 函数 \(\Phi\) 在开集 \(G_0\) 的每个构成区间 \(G_{k, i}\) 上都是常值函数, 这是因为任取 \(x_1, x_2 \in G_{k, i}\), 有集合的相等关系:
 \[\{y \in P_0 ~ \colon y \leqslant x_1\} = \{y \in P_0 ~ \colon y \leqslant x_2\}\]
 从而 \(\Phi\) 在开集 \(G_0\) 上连续.
 
+此外, \(G_0\) 的任一构成区间 \((c, d)\) 的两个端点满足 \(\phi(c) = \phi(d)\): 设 \((c, d)\) 是第 \(N_0\) 步挖去的区间, 那么 \(c, d\) 的数字 \(a_n\) 在前 \(N_0 - 1\) 位相同, \(a_{N_0}(c) = 0,\) \(a_{N_0}(d) = 1,\) 并且 \(c\) 在 \(N_0\) 位之后全取 \(1\), \(d\) 在 \(N_0\) 位之后全取 \(0\) (这是端点的表示方式), 于是
+\[\phi(c) = \sum_{n < N_0} \dfrac{a_n}{2^n} + \sum_{n = N_0 + 1}^{\infty} \dfrac{1}{2^n} = \sum_{n < N_0} \dfrac{a_n}{2^n} + \dfrac{1}{2^{N_0}} = \phi(d).\]
+
 其次, 对于 \(P_0\) 中的任意两点 \(x_k = \displaystyle \sum\limits_{n=1}^{\infty} \dfrac{2a_n(k)}{3^n}, ~ k = 1, 2\), 若 \(x_1 < x_2\), 那么存在 \(N_0 \in \mathbb{N}\) 使得 \(a_{N_0}(1) = 0, a_{N_0}(2) = 1\), 并且对任意的 \(n < N_0\), 有 \(a_n(1) = a_n(2)\). 于是
 \[\begin{aligned}
-\phi(x_2) - \phi(x_1) & = \sum\limits_{n=1}^{\infty} \dfrac{a_n(2)}{2^n} - \sum\limits_{n=1}^{\infty} \dfrac{a_n(1)}{2^n} \\
-& = \sum\limits_{n=N_0}^{\infty} \dfrac{a_n(2)}{2^n} - \sum\limits_{n=N_0}^{\infty} \dfrac{a_n(1)}{2^n} > 0,
+\phi(x_2) - \phi(x_1) & = \sum_{n=1}^{\infty} \dfrac{a_n(2)}{2^n} - \sum_{n=1}^{\infty} \dfrac{a_n(1)}{2^n} \\
+& = \sum_{n=N_0}^{\infty} \dfrac{a_n(2) - a_n(1)}{2^n} \geqslant \dfrac{1}{2^{N_0}} - \sum_{n=N_0+1}^{\infty} \dfrac{1}{2^n} = 0,
 \end{aligned}\]
-所以 \(\Phi\) 在 \(P_0\) 上单调递增, 从而在区间 \([0, 1]\) 上单调递增.
+所以 \(\Phi\) 在 \(P_0\) 上单调不减, 从而在区间 \([0, 1]\) 上单调不减.
 
-对于任意的 \(\displaystyle x = \sum\limits_{n=1}^{\infty} \dfrac{2a_n(x)}{3^n} \in P_0\), 以及任意的 \(\varepsilon > 0\), 令 \(N = \lceil \log_2 \dfrac{1}{\varepsilon} \rceil + 1\) (假设 \(\varepsilon\) 充分小, 使得 \(N \geqslant 1\)), 并取 \(\delta = \dfrac{1}{3^{N+1}}\), 那么
-\[\sup_{y \in B(x, \delta)} \lvert \Phi(x) - \Phi(y) \rvert \leqslant \sup_{y \in B(x, 2\delta) \cap* P_0} \lvert \Phi(x) - \Phi(y) \rvert = \sup_{y \in B(x, 2\delta) \cap* P_0} \lvert \phi(x) - \phi(y) \rvert.\]
+对于任意的 \(\displaystyle x = \sum\limits_{n=1}^{\infty} \dfrac{2a_n(x)}{3^n} \in P_0\), 以及任意的 \(\varepsilon > 0\), 令 \(N = \lceil \log_2 \dfrac{1}{\varepsilon} \rceil + 1\) (假设 \(\varepsilon\) 充分小, 使得 \(N \geqslant 1\)), 并取 \(\delta = \dfrac{1}{3^{N+1}}\). 对任意 \(y \in B(x, \delta) \cap* [0, 1]\), 令 \(z_y = \max \{ z \in P_0 ~ : ~ z \leqslant y \}\) (该集合包含 \(0\), 非空, 又是紧集 \(P_0\) 与 \((-\infty, y]\) 的交, 故最大值可以取到), 则由 \(\phi\) 在 \(P_0\) 上单调不减知 \(\Phi(y) = \sup_{P_0 \ni z \leqslant y} \phi(z) = \phi(z_y)\). 我们断言
+\[
+\lvert \phi(x) - \phi(z_y) \rvert \leqslant \sup_{u \in B(x, 2\delta) \cap* P_0} \lvert \phi(x) - \phi(u) \rvert :
+\]
+若 \(y \geqslant x\), 则 \(x \in \{ z \in P_0 ~ : ~ z \leqslant y \}\), 从而 \(x \leqslant z_y \leqslant y < x + \delta\), 即 \(z_y \in B(x, 2\delta) \cap* P_0\), 断言显然; 若 \(y < x\) 且 \(z_y \in B(x, 2\delta)\), 断言同样显然; 若 \(y < x\) 且 \(z_y \notin B(x, 2\delta)\), 则 \(z_y < x - 2\delta\), 由 \(z_y\) 的最大性知 \((z_y, y] \cap* P_0 = \emptyset\), 从而 \((z_y, y]\) 含于 \(G_0\) 的某个构成区间 \((z_y, d)\) 之中, 其中 \(d \in P_0\) 且 \(y < d \leqslant x\) (后一不等式是因为 \(x \in P_0\) 而 \((z_y, d)\) 内没有 \(P_0\) 的点), 结合端点性质 \(\phi(z_y) = \phi(d)\): 若 \(x = d\), 则 \(\lvert \phi(x) - \phi(z_y) \rvert = 0\); 若 \(x > d\), 则 \(\lvert x - d \rvert < \lvert x - y \rvert < \delta\), 即 \(d \in B(x, \delta) \cap* P_0\), 故 \(\lvert \phi(x) - \phi(z_y) \rvert = \lvert \phi(x) - \phi(d) \rvert\) 不超过断言之右端. 断言得证, 于是
+\[\sup_{y \in B(x, \delta) \cap* [0,1]} \lvert \Phi(x) - \Phi(y) \rvert = \sup_{y \in B(x, \delta) \cap* [0,1]} \lvert \phi(x) - \phi(z_y) \rvert \leqslant \sup_{y \in B(x, 2\delta) \cap* P_0} \lvert \phi(x) - \phi(y) \rvert.\]
 对于任意 \(\displaystyle y = \sum\limits_{n=1}^{\infty} \dfrac{2a_n(y)}{3^n} \in B(x, 2\delta) \cap* P_0\), 有
 \[a_n(y) = a_n(x), ~ n = 1, 2, \cdots, N,\]
 于是
@@ -360,7 +364,7 @@ G_0 & = \bigcup\limits_{k=1}^{\infty} \bigcup\limits_{i=1}^{2^{k-1}} G_{k, i}.
 \lvert \phi(x) - \phi(y) \rvert & = \left\lvert \sum\limits_{n=1}^{\infty} \dfrac{a_n(x)}{2^n} - \sum\limits_{n=1}^{\infty} \dfrac{a_n(y)}{2^n} \right\rvert = \left\lvert \sum\limits_{n=N+1}^{\infty} \dfrac{a_n(x)}{2^n} - \sum\limits_{n=N+1}^{\infty} \dfrac{a_n(y)}{2^n} \right\rvert \\
 & \leqslant \sum\limits_{n=N+1}^{\infty} \dfrac{1}{2^n} = \dfrac{1}{2^{N}} < \varepsilon.
 \end{aligned}\]
-这就证明了 \(\displaystyle \sup_{y \in B(x, \delta)} \lvert \Phi(x) - \Phi(y) \rvert \leqslant \varepsilon\), 即 \(\Phi\) 在 \(P_0\) 的每个点处都是连续的. 所以 \(\Phi\) 在 \([0, 1]\) 的每个点处都是连续的.
+这就证明了 \(\displaystyle \sup_{y \in B(x, \delta) \cap* [0,1]} \lvert \Phi(x) - \Phi(y) \rvert \leqslant \varepsilon\), 即 \(\Phi\) 在 \(P_0\) 的每个点处都是连续的. 所以 \(\Phi\) 在 \([0, 1]\) 的每个点处都是连续的.
 
 由于 \(\Phi\) 在开集 \(G_0\) 的每个构成区间 \(G_{k, i}\) 上都是常值函数, 因此它在开集 \(G_0\) 的每点处的导数值都是 \(0\). 又由于开集 \(G_0\) 的测度为 \(m G_0 = 1 = m ([0, 1])\), 所以 \(\Phi\) 几乎处处为0的导数.
 
@@ -376,7 +380,7 @@ G_0 & = \bigcup\limits_{k=1}^{\infty} \bigcup\limits_{i=1}^{2^{k-1}} G_{k, i}.
 \[\sum\limits_{i=1}^{n} (b_i - a_i) \leqslant m(G) < \delta,\]
 从而有
 \begin{equation}
-\label{eq:cau-real-analysis-exam2024-4-2-1}
+\label{eq:cau-real-analysis-exam2023-4-2-1}
 \sum\limits_{i=1}^{n} (\Phi(b_i) - \Phi(a_i)) < \varepsilon.
 \end{equation}
 另一方面, 每一个闭区间 \([b_i, a_{i+1}], i = 1, \dots, n-1\), 都包含于 \(G_0\) 的某个构成区间中, 而 Cantor 函数在这些构成区间上是常值函数, 于是
@@ -386,7 +390,7 @@ G_0 & = \bigcup\limits_{k=1}^{\infty} \bigcup\limits_{i=1}^{2^{k-1}} G_{k, i}.
 \end{aligned}\]
 由于 \(\{I_i = (a_i, b_i)\}_{i = 1, \dots, n}\) 覆盖了 \(P_0\), 不妨设 \(a_1 < b_1 < a_2 < b_2 < \cdots < a_n < b_n\), 因此 \(a_1 < 0, b_n > 1\), 从而有 \(\Phi(a_1) = 0, \Phi(b_n) = 1\). 于是有
 \[\sum\limits_{i=1}^{n} (\Phi(b_i) - \Phi(a_i)) = \Phi(b_n) - \Phi(a_1) = 1.\]
-这与式 \eqref{eq:cau-real-analysis-exam2024-4-2-1} 矛盾, 因此 \(\Phi\) 不是绝对连续的.
+这与式 \eqref{eq:cau-real-analysis-exam2023-4-2-1} 矛盾, 因此 \(\Phi\) 不是绝对连续的.
 \end{enumerate}
 \end{solution}
 
