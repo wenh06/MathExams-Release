@@ -40,7 +40,7 @@ A \triangle B & = (A \setminus B) \cup* (B \setminus A) = (A \cap* B^c) \cup* (B
 \end{question}
 
 \begin{solution}
-由勒贝格积分的 (绝对) 连续性, 以及 $f(x)$ 非负知, $\displaystyle F(x) = \int_{(-\infty, x]} f(t) ~ \mathrm{d} t$ 是 $\mathbb{R}$ 上连续且单调递增的函数. \score{2}
+由 Lebesgue 积分的 (绝对) 连续性, 以及 $f(x)$ 非负知, $\displaystyle F(x) = \int_{(-\infty, x]} f(t) ~ \mathrm{d} t$ 是 $\mathbb{R}$ 上连续且单调递增的函数. \score{2}
 于是 $\displaystyle \lim_{x\to\infty} F(x)$ 为有限实数或者等于 $\infty.$ 由于 $f(x)$ 可积, 所以
 \begin{equation*}
 \lim_{x\to\infty} F(x) = \int_{\mathbb{R}} f(x) ~ \mathrm{d} x < \infty \score{2}
@@ -55,7 +55,7 @@ a = \int_{\mathbb{R}} F(x) ~ \mathrm{d} x \geqslant \int_{[X, X + 2a / c + 1]} F
 \begin{equation*}
 0 = c = \lim_{x\to\infty} F(x) = \int_{\mathbb{R}} f(x) ~ \mathrm{d} x. \score{2}
 \end{equation*}
-由勒贝格积分的唯一性知, $f(x)$ 几乎处处等于 $0.$ \score{1}
+由 Lebesgue 积分的唯一性知, $f(x)$ 几乎处处等于 $0.$ \score{1}
 \end{solution}
 
 
@@ -149,13 +149,13 @@ $f(x)$ 不一定是可测函数 \score{6}
 \end{solution}
 
 \begin{question}[points = 10]
-设 $f(x)$ 是定义在区间 $[a, b)$ 上的\chemph{非负有限}的可测函数, $a < b.$ 若 $f(x)$ 在任意闭区间 $[a, c] \subset* [a, b)$ 上黎曼可积, 并且\chemph{反常积分} $\displaystyle \int_a^b f(x) ~ \mathrm{d}x$ 收敛, 请问 $f(x)$ 是否在 $[a, b)$ 上勒贝格可积? 若是, 请给出证明; 若否, 请给出反例.
+设 $f(x)$ 是定义在区间 $[a, b)$ 上的\chemph{非负有限}的可测函数, $a < b.$ 若 $f(x)$ 在任意闭区间 $[a, c] \subset* [a, b)$ 上 Riemann 可积, 并且\chemph{反常积分} $\displaystyle \int_a^b f(x) ~ \mathrm{d}x$ 收敛, 请问 $f(x)$ 是否在 $[a, b)$ 上 Lebesgue 可积? 若是, 请给出证明; 若否, 请给出反例.
 
 % \noindent\scoringbox
 \end{question}
 
 \begin{solution}
-$f(x)$ 是在 $[a, b)$ 上勒贝格可积的函数. \score{5}
+$f(x)$ 是在 $[a, b)$ 上 Lebesgue 可积的函数. \score{5}
 
 考虑区间列 $E_n = \left[ a, b_n \right] \subset* [a, b), n \in \mathbb{N},$ 其中 $b_n = a + (b - a) \dfrac{n}{n+1},$ 以及相应的定义在 $[a, b)$ 区间上的非负可测函数列
 \[f_n(x) := f(x) \cdot \chi_{E_n}(x),\]

@@ -317,7 +317,7 @@ E = \{ \xi \in \mathbb{R} ~:~ \xi ~ \text{为 $\{x_n\}$ 的某个子列的极限
 
 
 \begin{question}[points = 10]
-设 $f(x), g(x)$ 是定义在 $[0, +\infty)$ 上的连续函数, $f(x)$ 在任何闭区间 $[a, b] \subset* [0, +\infty)$ 上黎曼可积. 假设反常积分 $\displaystyle \int_0^{+\infty} f(x) ~ \mathrm{d} x$ 收敛, 并且有 $\displaystyle \lim_{x\to+\infty} g(x) = 0.$ 请问反常积分 $\displaystyle \int_0^{+\infty} f(x)g(x) ~ \mathrm{d} x$ 是否一定收敛? 若是, 请给出证明; 若否, 请给出反例.
+设 $f(x), g(x)$ 是定义在 $[0, +\infty)$ 上的连续函数, $f(x)$ 在任何闭区间 $[a, b] \subset* [0, +\infty)$ 上 Riemann 可积. 假设反常积分 $\displaystyle \int_0^{+\infty} f(x) ~ \mathrm{d} x$ 收敛, 并且有 $\displaystyle \lim_{x\to+\infty} g(x) = 0.$ 请问反常积分 $\displaystyle \int_0^{+\infty} f(x)g(x) ~ \mathrm{d} x$ 是否一定收敛? 若是, 请给出证明; 若否, 请给出反例.
 
 % \noindent\scoringbox
 \end{question}
@@ -381,7 +381,7 @@ f(x) = f\left(\frac{k}{n}\right) + f'\left(\frac{k}{n}\right)\left(x - \frac{k}{
 \left| \int_{\frac{k-1}{n}}^{\frac{k}{n}} f(x) ~ \mathrm{d}x - \frac{1}{n} f\left(\frac{k}{n}\right) + \frac{1}{2n^2} f'\left(\frac{k}{n}\right) \right| = |R_k| \leqslant \frac{M}{6n^3}.
 \]
 
-\item 根据黎曼积分的区间可加性, 将 $k=1, 2, \dots, n$ 的所有区间积分相加:
+\item 根据 Riemann 积分的区间可加性, 将 $k=1, 2, \dots, n$ 的所有区间积分相加:
 \[
 \int_0^1 f(x) ~ \mathrm{d}x = \sum_{k=1}^n \int_{\frac{k-1}{n}}^{\frac{k}{n}} f(x) ~ \mathrm{d}x = \frac{1}{n} \sum_{k=1}^n f\left(\frac{k}{n}\right) - \frac{1}{2n^2} \sum_{k=1}^n f'\left(\frac{k}{n}\right) + \sum_{k=1}^n R_k.
 \]
@@ -389,7 +389,7 @@ f(x) = f\left(\frac{k}{n}\right) + f'\left(\frac{k}{n}\right)\left(x - \frac{k}{
 \[
 n \left( \frac{1}{n} \sum_{k=1}^n f\left(\frac{k}{n}\right) - \int_0^1 f(x) ~ \mathrm{d}x \right) = \frac{1}{2n} \sum_{k=1}^n f'\left(\frac{k}{n}\right) - n \sum_{k=1}^n R_k.
 \]
-对于右侧第一项, 由于 $f'(x)$ 在 $[0,1]$ 上连续, 其构成了 $f'(x)$ 的黎曼和, 由微积分基本定理:
+对于右侧第一项, 由于 $f'(x)$ 在 $[0,1]$ 上连续, 其构成了 $f'(x)$ 的 Riemann 和, 由微积分基本定理:
 \[
 \lim_{n\to\infty} \frac{1}{2} \left( \frac{1}{n} \sum_{k=1}^n f'\left(\frac{k}{n}\right) \right) = \frac{1}{2} \int_0^1 f'(x) ~ \mathrm{d}x = \frac{f(1) - f(0)}{2}.
 \]

@@ -33,6 +33,29 @@
 \newcommand{\settotal}[1]{\renewcommand{\CAU@total}{#1}}
 \newcommand{\setexamtype}[1]{\renewcommand{\CAU@type}{#1}}
 
+% --- 数学否定符号的星号修正 ---
+% unicode-math 的 \not{<sym>} 会优先调用现成的否定命令 (\nsim, \nsubset 等)。
+% exam-zh 把 \nsubset 等定义成带星变体 (无星 = 自绘字形, 有星 = 原始字形),
+% 因此 \not\subset* 中尾随的 * 会被 \nsubset 消费, 渲染出原始字形;
+% 但 \nsim / \ncong 被 exam-zh 定义成无星版本, 导致 \not\sim* 渲染成
+% 自绘 ≁ 加一个落单的 *。
+%
+% 修复: 在 exam-zh 重定义之后 (\AtBeginDocument) 给 \nsim / \ncong 补上
+% 带星形式。星号参数只用于消费 \not\sim* 里落单的 *, 两个分支都渲染
+% unicode 原始字形 (U+2241 ≁ / U+2247 ≉)。注意不能用 \let 把 exam-zh 的
+% \nsim 拷贝到别的名字留作无星分支 —— 它是可展开 ltcmd 命令, 体内硬编码
+% 自身名字, 拷贝会破坏 ltcmd 的参数抓取状态; 而无星形式本就被
+% check-exam-zh-symbols.py 禁止, 无需保留其自绘字形。
+% \Ucharcat 为 XeTeX 原语 (本项目固定用 XeLaTeX 编译); unicode-math 对
+% 原始符号的定义就是相应 Unicode 字符记号本身 (经 \Umathcode 映射到数学
+% 字体), 故生成同一字符记号即可还原原始字形。
+\AtBeginDocument{%
+  \edef\CAU@um@nsim{\Ucharcat "2241 12 }%
+  \edef\CAU@um@ncong{\Ucharcat "2247 12 }%
+  \RenewDocumentCommand{\nsim}{s}{\CAU@um@nsim}%
+  \RenewDocumentCommand{\ncong}{s}{\CAU@um@ncong}%
+}
+
 % 基础包加载
 \RequirePackage{siunitx}
 \RequirePackage{relsize}

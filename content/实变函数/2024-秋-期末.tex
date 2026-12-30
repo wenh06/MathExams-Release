@@ -19,18 +19,18 @@
 % \noindent\scoringbox
 
 \begin{question}[points = 7]
-设 $f: [0, 1] \to \mathbb{R}$ 为黎曼可积函数, 证明$\lim\limits_{n\to\infty} \int_0^1 f(x) x^n \mathrm{d} x = 0.$
+设 $f: [0, 1] \to \mathbb{R}$ 为 Riemann 可积函数, 证明$\lim\limits_{n\to\infty} \int_0^1 f(x) x^n \mathrm{d} x = 0.$
 \end{question}
 
 \begin{solution}
-由函数黎曼可积的勒贝格判别法知, $f$ 在定义域 $[0, 1]$ 上有界且几乎处处连续. 由于 $f$ 有界, 不妨设 $\lvert f(x) \rvert \leqslant M, ~ \forall ~ x \in [0, 1].$
-于是在 $[0, 1]$ 上, $f(x) x^n$ 也有界, 即 $|f(x) x^n| \leqslant M,$ 且几乎处处连续, 从而是黎曼可积的. 黎曼可积函数的黎曼积分与勒贝格积分相等,
-于是我们对勒贝格积分证明 $\lim\limits_{n\to\infty} \int_{[0, 1]} f(x) x^n \mathrm{d} x = 0$ 即可. \score{2}
+由函数 Riemann 可积的 Lebesgue 判别法知, $f$ 在定义域 $[0, 1]$ 上有界且几乎处处连续. 由于 $f$ 有界, 不妨设 $\lvert f(x) \rvert \leqslant M, ~ \forall ~ x \in [0, 1].$
+于是在 $[0, 1]$ 上, $f(x) x^n$ 也有界, 即 $|f(x) x^n| \leqslant M,$ 且几乎处处连续, 从而是 Riemann 可积的. Riemann 可积函数的 Riemann 积分与 Lebesgue 积分相等,
+于是我们对 Lebesgue 积分证明 $\lim\limits_{n\to\infty} \int_{[0, 1]} f(x) x^n \mathrm{d} x = 0$ 即可. \score{2}
 
-由于 $f$ 在 $[0, 1]$ 上勒贝格可积当且仅当 $\lvert f \rvert$勒贝格可积. \score{2}
+由于 $f$ 在 $[0, 1]$ 上 Lebesgue 可积当且仅当 $\lvert f \rvert$ Lebesgue 可积. \score{2}
 另一方面, 在 $[0, 1]$ 上恒有
 \[\lvert f(x) x^n \rvert \leqslant \lvert f(x) \rvert \leqslant M,\]
-于是由勒贝格控制收敛定理 (或者由界收敛定理) 知 \score{3}
+于是由 Lebesgue 控制收敛定理 (或者由界收敛定理) 知 \score{3}
 \[\lim\limits_{n\to\infty} \int_{[0, 1]} f(x) x^n ~ \mathrm{d} x = \int_{[0, 1]} \lim\limits_{n\to\infty} f(x) x^n ~ \mathrm{d} x = \int_{[0, 1]} \begin{cases}
 0, & x \in [0, 1), \\
 f(1), & x = 1.
@@ -66,7 +66,7 @@ f(1), & x = 1.
 }
 
 \begin{question}[points = 10]
-请问 $\mathbb{R}$ 中勒贝格\chemph{不可测集}是否存在? 如果不存在, 请给出证明; 如果存在, 请给一个具体的例子 (\chemph{不需要}进一步证明它是勒贝格不可测的).
+请问 $\mathbb{R}$ 中 Lebesgue \chemph{不可测集}是否存在? 如果不存在, 请给出证明; 如果存在, 请给一个具体的例子 (\chemph{不需要}进一步证明它是 Lebesgue 不可测的).
 
 % \noindent\scoringbox
 \end{question}
@@ -77,7 +77,7 @@ f(1), & x = 1.
 具体例子 (任写一个即可, 包括但不限于如下): \score{5}
 \begin{itemize}
 \item[(1).] 考虑等价类 $[0, 1) / \sim*,$ 其中等价关系 $\sim*$ 定义为 $x \sim* y \Leftrightarrow x - y \in \mathbb{Q}.$
-从每一类中取一个代表元, 那么这些代表元构成的集合 $E$ 就是一个勒贝格不可测集.
+从每一类中取一个代表元, 那么这些代表元构成的集合 $E$ 就是一个 Lebesgue 不可测集.
 \end{itemize}
 \end{solution}
 
@@ -337,9 +337,9 @@ n, & x \in (0, 1/n), \\
 }
 
 \begin{question}[points = 10]
-已知对于任意非奇异线性变换 $T: \mathbb{R}^n \to \mathbb{R}^n,$ 以及任意可测集 $E \subset* \mathbb{R}^n,$ 有 $m(T(E)) = \lvert \det T \rvert \cdot m E,$ 这里的 $m$ 是 $\mathbb{R}^n$ 上的勒贝格测度 (\chemph{注意, 这是题目给的已知结论, 不需要你证明}).
+已知对于任意非奇异线性变换 $T: \mathbb{R}^n \to \mathbb{R}^n,$ 以及任意可测集 $E \subset* \mathbb{R}^n,$ 有 $m(T(E)) = \lvert \det T \rvert \cdot m E,$ 这里的 $m$ 是 $\mathbb{R}^n$ 上的 Lebesgue 测度 (\chemph{注意, 这是题目给的已知结论, 不需要你证明}).
 
-现设 $f \in L^1(\mathbb{R}),$ 即 $f$ 是 $\mathbb{R}$ 上勒贝格可积函数, $a > 0$ 为常数.
+现设 $f \in L^1(\mathbb{R}),$ 即 $f$ 是 $\mathbb{R}$ 上 Lebesgue 可积函数, $a > 0$ 为常数.
 \begin{enumerate}
 \item 证明非负数项级数 $\sum_{n = 1}^\infty \int_{\mathbb{R}} n^{-a} \lvert f(nx) \rvert ~ \mathrm{d} x$ 收敛.
 \item 证明 $\lim\limits_{n\to\infty} n^{-a} f(nx) = 0$ 在 $\mathbb{R}$ 上几乎处处成立.
@@ -350,7 +350,7 @@ n, & x \in (0, 1/n), \\
 
 \begin{solution}
 \begin{enumerate}
-\item 由于 $f$ 是 $\mathbb{R}$ 上勒贝格可积函数, 所以 $\lvert f \rvert$ 也是 $\mathbb{R}$ 上勒贝格可积函数. \score{1}
+\item 由于 $f$ 是 $\mathbb{R}$ 上 Lebesgue 可积函数, 所以 $\lvert f \rvert$ 也是 $\mathbb{R}$ 上 Lebesgue 可积函数. \score{1}
 考虑 $\mathbb{R} \to \mathbb{R}$ 的非奇异线性变换 $x \mapsto y = nx,$ 那么 $\mathrm{d} y = n \mathrm{d} x,$ \score{1}
 于是有
 \begin{equation*}
@@ -383,8 +383,8 @@ n^{-a} \lvert f(nx) \rvert \xrightarrow{\text{~a.e.~}} 0 ~ (n \to \infty),
 \begin{question}[points = 10]
 设基本集为 $X = \mathbb{R}^n,$ 以下我们考虑的集合都是它的子集.
 \begin{enumerate}
-\item 请证明勒贝格外测度的正则性: 对任意集合 $E \subset* X,$ 存在 $G_{\delta}$-集 $A,$ 使得 $A \supset* E$ 且 $m A = m^* E.$
-\item 对于某个集合 $E \subset* X,$ 若存在勒贝格可测集 $E_0 \supset* E,$ 满足 $m E_0 < \infty$ 与 $m E_0 = m^* E + m^* (E_0 \setminus E),$ 请证明 $E$ 必然也是勒贝格可测集.
+\item 请证明 Lebesgue 外测度的正则性: 对任意集合 $E \subset* X,$ 存在 $G_{\delta}$-集 $A,$ 使得 $A \supset* E$ 且 $m A = m^* E.$
+\item 对于某个集合 $E \subset* X,$ 若存在 Lebesgue 可测集 $E_0 \supset* E,$ 满足 $m E_0 < \infty$ 与 $m E_0 = m^* E + m^* (E_0 \setminus E),$ 请证明 $E$ 必然也是 Lebesgue 可测集.
 \end{enumerate}
 
 % \noindent\scoringbox

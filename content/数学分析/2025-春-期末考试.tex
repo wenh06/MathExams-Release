@@ -87,13 +87,13 @@ B 正确的原因: $\mathbb{R}^n$ 中的有界闭集是紧集, 紧集在连续�
 \end{solution}
 
 \begin{question}
-设 $\{f_n(x)\}_{n\in\mathbb{N}}$ 是定义在 $[0, 1]$ 区间上的黎曼可积函数列, 并且有公共的界, 即存在正实数 $M,$ 使得 $|f_n(x)| \leqslant M$ 对任意的 $n \in \mathbb{N},$ 以及任意的 $x \in [0, 1]$ 都成立. 若 $\{f_n(x)\}_{n\in\mathbb{N}}$ 的极限函数存在 $\displaystyle f(x) = \lim_{n\to\infty} f_n(x),$ 那么以下说法\chemph{正确}的是 \paren[D]
+设 $\{f_n(x)\}_{n\in\mathbb{N}}$ 是定义在 $[0, 1]$ 区间上的 Riemann 可积函数列, 并且有公共的界, 即存在正实数 $M,$ 使得 $|f_n(x)| \leqslant M$ 对任意的 $n \in \mathbb{N},$ 以及任意的 $x \in [0, 1]$ 都成立. 若 $\{f_n(x)\}_{n\in\mathbb{N}}$ 的极限函数存在 $\displaystyle f(x) = \lim_{n\to\infty} f_n(x),$ 那么以下说法\chemph{正确}的是 \paren[D]
 
 \begin{choices}
-\item 若积分值序列的极限 $\displaystyle \lim_{n\to\infty} \int_0^{+\infty} f_n(x) ~ \mathrm{d}x$ 也存在, 则极限函数 $f(x)$ 必然黎曼可积
+\item 若积分值序列的极限 $\displaystyle \lim_{n\to\infty} \int_0^{+\infty} f_n(x) ~ \mathrm{d}x$ 也存在, 则极限函数 $f(x)$ 必然 Riemann 可积
 \item 若积分值序列的极限 $\displaystyle \lim_{n\to\infty} \int_0^{+\infty} f_n(x) ~ \mathrm{d}x$ 也存在, 则 $\{f_n(x)\}_{n\in\mathbb{N}}$ 必然一致收敛到 $f(x)$
-\item 若极限函数 $f(x)$ 黎曼可积, 则 $\{f_n(x)\}_{n\in\mathbb{N}}$ 必然一致收敛到 $f(x)$
-\item 若极限函数 $f(x)$ 黎曼可积, 则积分值序列的极限 $\displaystyle \lim_{n\to\infty} \int_0^{+\infty} f_n(x) ~ \mathrm{d}x$ 也必存在, 并且有 $\displaystyle \lim_{n\to\infty} \int_0^{+\infty} f_n(x) ~ \mathrm{d}x = \int_0^{+\infty} f(x) ~ \mathrm{d}x$
+\item 若极限函数 $f(x)$ Riemann 可积, 则 $\{f_n(x)\}_{n\in\mathbb{N}}$ 必然一致收敛到 $f(x)$
+\item 若极限函数 $f(x)$ Riemann 可积, 则积分值序列的极限 $\displaystyle \lim_{n\to\infty} \int_0^{+\infty} f_n(x) ~ \mathrm{d}x$ 也必存在, 并且有 $\displaystyle \lim_{n\to\infty} \int_0^{+\infty} f_n(x) ~ \mathrm{d}x = \int_0^{+\infty} f(x) ~ \mathrm{d}x$
 \end{choices}
 \end{question}
 
@@ -101,7 +101,7 @@ B 正确的原因: $\mathbb{R}^n$ 中的有界闭集是紧集, 紧集在连续�
 A 的反例: 令 $\mathbb{Q} \cap* [0, 1] = \{r_1, r_2, \dots\},$ 定义 $f_n(x) = \begin{cases}
 1, & x \in \{r_1, r_2, \dots, r_n\},\\
 0, & \text{其余情况}.
-\end{cases}$ 那么 $\displaystyle \int_0^1 f_n(x) ~ \mathrm{d}x = 0,$ 其极限等于 $0,$ 但 $\{f_n(x)\}_{n\in\mathbb{N}}$ 的极限函数为狄利克雷函数, 不是黎曼可积的.
+\end{cases}$ 那么 $\displaystyle \int_0^1 f_n(x) ~ \mathrm{d}x = 0,$ 其极限等于 $0,$ 但 $\{f_n(x)\}_{n\in\mathbb{N}}$ 的极限函数为狄利克雷函数, 不是 Riemann 可积的.
 
 B 的反例同上. 容易看到对任意 $n \in \mathbb{N},$ 总存在 $x,$ 例如 $r_{n+1},$ 使得 $f_n(x) = 0,$ 而 $f(x) = 1,$ 所以 $\{f_n(x)\}_{n\in\mathbb{N}}$ 不是一致收敛到 $f(x)$ 的.
 
@@ -110,7 +110,7 @@ C 的反例: $f_n(x) = x^n,$ 极限函数为 $f(x) = \begin{cases}
 1, & x = 1.
 \end{cases}$ $\{f_n(x)\}_{n\in\mathbb{N}}$ 不是一致收敛到 $f(x)$ 的.
 
-D 是黎曼可积函数空间的有界收敛定理.
+D 是 Riemann 可积函数空间的有界收敛定理.
 \end{solution}
 
 \begin{question}

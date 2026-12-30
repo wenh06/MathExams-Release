@@ -22,20 +22,20 @@
 设 $f(x)$ 是定义在闭区间 $[a, b]$ 上的实值函数. 以下说法正确的是 \paren[A]
 
 \begin{choices}
-\item 若 $f(x)$ 在 $[a, b]$ 上黎曼可积, 则 $|f(x)|$ 必然也在 $[a, b]$ 上黎曼可积.
-\item 若 $|f(x)|$ 在 $[a, b]$ 上黎曼可积, 则 $f(x)$ 必然也在 $[a, b]$ 上黎曼可积.
-\item 若 $f(x)$ 在 $[a, b]$ 的任意子区间 $[a, c]$ 上黎曼可积, $a < c < b,$ 且极限 $\displaystyle \lim_{c\to b-} \int_a^c f(x) ~ \mathrm{d} x$ 存在, 则 $f(x)$ 必然也在 $[a, b]$ 上黎曼可积.
-% \item 若 $f(x)$ 在 $[a, b]$ 上黎曼可积, 则 $f(x)$ 至多有可列多个间断点.
-\item 若 $f(x)$ 在 $[a, b]$ 上黎曼可积, 改变 $f(x)$ 至多可列多个点上的取值, 则 $f(x)$ 在 $[a, b]$ 上的可积性与积分值都不变.
+\item 若 $f(x)$ 在 $[a, b]$ 上 Riemann 可积, 则 $|f(x)|$ 必然也在 $[a, b]$ 上 Riemann 可积.
+\item 若 $|f(x)|$ 在 $[a, b]$ 上 Riemann 可积, 则 $f(x)$ 必然也在 $[a, b]$ 上 Riemann 可积.
+\item 若 $f(x)$ 在 $[a, b]$ 的任意子区间 $[a, c]$ 上 Riemann 可积, $a < c < b,$ 且极限 $\displaystyle \lim_{c\to b-} \int_a^c f(x) ~ \mathrm{d} x$ 存在, 则 $f(x)$ 必然也在 $[a, b]$ 上 Riemann 可积.
+% \item 若 $f(x)$ 在 $[a, b]$ 上 Riemann 可积, 则 $f(x)$ 至多有可列多个间断点.
+\item 若 $f(x)$ 在 $[a, b]$ 上 Riemann 可积, 改变 $f(x)$ 至多可列多个点上的取值, 则 $f(x)$ 在 $[a, b]$ 上的可积性与积分值都不变.
 \end{choices}
 \end{question}
 
 \begin{solution}
-B 的反例: $f(x) = 2 D(x) - 1,$ 其中 $D(x)$ 为 $[0, 1]$ 区间上的狄利克雷函数, $f(x)$ 不是黎曼可积的, 但 $|f(x)|$ 为常值函数 $1.$
+B 的反例: $f(x) = 2 D(x) - 1,$ 其中 $D(x)$ 为 $[0, 1]$ 区间上的狄利克雷函数, $f(x)$ 不是 Riemann 可积的, 但 $|f(x)|$ 为常值函数 $1.$
 
 C 的反例: $\displaystyle f(x) = \begin{cases} 1/\sqrt{1- x}, & 0 \leqslant x < 1, \\ 0, & x = 1. \end{cases}$
 
-% D 的反例: 设 $P_0$ 为 $[0, 1]$ 区间上的康托三分集, $G_0$ 是其补集, $f(x) = \begin{cases} 1, & x \in P_0, \\ 0, & x \in G_0, \end{cases}$ 为 $P_0$ 的特征函数. 容易证明 $f(x)$ 的间断点集等于 $P_0,$ 是零测集, 故 $f(x)$ 黎曼可积, 但 $P_0$ 具有连续统的势. 这个选项关键点在于函数黎曼可积能推出它几乎处处连续, 即它的间断点集是零测集, 但零测集不一定要至多可列, 具有连续统势的集合也可能是零测集.
+% D 的反例: 设 $P_0$ 为 $[0, 1]$ 区间上的康托三分集, $G_0$ 是其补集, $f(x) = \begin{cases} 1, & x \in P_0, \\ 0, & x \in G_0, \end{cases}$ 为 $P_0$ 的特征函数. 容易证明 $f(x)$ 的间断点集等于 $P_0,$ 是零测集, 故 $f(x)$ Riemann 可积, 但 $P_0$ 具有连续统的势. 这个选项关键点在于函数 Riemann 可积能推出它几乎处处连续, 即它的间断点集是零测集, 但零测集不一定要至多可列, 具有连续统势的集合也可能是零测集.
 D 的反例: $[a, b] = [0, 1],$ $f(x) = 0$ 为常值函数, 将它在有理点的取值改为 $1,$ 则变为狄利克雷函数, 不可积.
 \end{solution}
 
@@ -85,7 +85,7 @@ D 中的无穷乘积发散到 $0.$
 \end{solution}
 
 \begin{question}
-设 $f(x)$ 是闭区间 $[a, b]$ 上的黎曼可积函数, $g(x)$ 在 $[a, b]$ 上除有限个点外可微且 $g(x) > 0$ 在 $[a, b]$ 上恒成立, $h(x)$ 是 $[a, b]$ 映射到 $[a, b]$ 自身 (不一定满射) 的连续函数. 以下函数必然黎曼可积的是 \paren[C]
+设 $f(x)$ 是闭区间 $[a, b]$ 上的 Riemann 可积函数, $g(x)$ 在 $[a, b]$ 上除有限个点外可微且 $g(x) > 0$ 在 $[a, b]$ 上恒成立, $h(x)$ 是 $[a, b]$ 映射到 $[a, b]$ 自身 (不一定满射) 的连续函数. 以下函数必然 Riemann 可积的是 \paren[C]
 
 \begin{choices}
 \item $\dfrac{f(x)}{g(x)}$
@@ -103,7 +103,7 @@ x, & x \neq 0, \\ 1, & x = 0. \end{cases}$
 
 B 的反例: $g(x) = x^2 \sin\frac{1}{x^2},$ 或者 Volterra 函数.
 
-D 的反例构造涉及 Cantor 集: $[a, b] = [0, 1],$ $f(x) = \begin{cases} 0, & x > 0, \\ 1, & x = 0. \end{cases},$ 任取一个 $[0, 1]$ 区间内的测度大于零的类 Cantor 集 $P,$ 并取 $\displaystyle h(x) = d(x, P) = \inf_{y\in P} |x - y|,$ 那么 $h(x)$ 是连续函数, 在 $P$ 上取值恒为零, 在 $P$ 之外取值大于零. 于是 $f\circ h(x) = \begin{cases} 1, & x \in P, \\ 0, & x \not \in P, \end{cases}$ 为类 Cantor 集 $P$ 的特征函数, 间断点集为 $P.$ 由函数黎曼可积的勒贝格判别法知 $f\circ h$ 不是黎曼可积的.
+D 的反例构造涉及 Cantor 集: $[a, b] = [0, 1],$ $f(x) = \begin{cases} 0, & x > 0, \\ 1, & x = 0. \end{cases},$ 任取一个 $[0, 1]$ 区间内的测度大于零的类 Cantor 集 $P,$ 并取 $\displaystyle h(x) = d(x, P) = \inf_{y\in P} |x - y|,$ 那么 $h(x)$ 是连续函数, 在 $P$ 上取值恒为零, 在 $P$ 之外取值大于零. 于是 $f\circ h(x) = \begin{cases} 1, & x \in P, \\ 0, & x \not \in P, \end{cases}$ 为类 Cantor 集 $P$ 的特征函数, 间断点集为 $P.$ 由函数 Riemann 可积的 Lebesgue 判别法知 $f\circ h$ 不是 Riemann 可积的.
 \end{solution}
 
 
@@ -272,7 +272,7 @@ S(t) & = \int_0^{\arcsin t} (t - \sin x) ~ \mathrm{d}x + \int_{\arcsin t}^{\pi/2
 \begin{equation*}
 D(x) = \begin{cases} 1, & x \in \mathbb{Q} \cap* [0, 1], \\ 0, & x \in [0, 1] \setminus \mathbb{Q}, \end{cases}
 \end{equation*}
-是否黎曼可积？ 若是, 请求出积分值; 若否, 请说明原因.
+是否 Riemann 可积？ 若是, 请求出积分值; 若否, 请说明原因.
 
 % \noindent\scoringbox
 \end{question}
@@ -307,7 +307,7 @@ D(x) = \begin{cases} 1, & x \in \mathbb{Q} \cap* [0, 1], \\ 0, & x \in [0, 1] \s
 \end{solution}
 
 \begin{question}[points = 10]
-设函数 $f(x)$ 在闭区间 $[a - 1, b + 1]$ 上黎曼可积, 并且对于所有 $-1 \leqslant h \leqslant 1,$ 记 $f_h(x) = f(x + h)$ 为定义在闭区间 $[a, b]$ 上的函数. 证明:
+设函数 $f(x)$ 在闭区间 $[a - 1, b + 1]$ 上 Riemann 可积, 并且对于所有 $-1 \leqslant h \leqslant 1,$ 记 $f_h(x) = f(x + h)$ 为定义在闭区间 $[a, b]$ 上的函数. 证明:
 \[\lim_{h \to 0} \int_a^b |f_h(x) - f(x)| ~ \mathrm{d} x = 0.\]
 % \noindent\scoringbox
 \end{question}

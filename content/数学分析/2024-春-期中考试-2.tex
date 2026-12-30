@@ -242,7 +242,7 @@ $(\text{cpv}) \int_{-\infty}^{+\infty} \dfrac{\sin x}{x} \mathrm{d} x = \lim\lim
 \begin{solution}
 本题是 (上册) 课本 \S 7.1 习题 9
 
-方法一：利用有界函数 Riemann 可积的勒贝格判别法. 设 $x_0$ 为 $f(x)$ 的连续点, 由于 $g(u)$ 在 $u=f(x_0)$ 点处连续, 因此 $x_0$ 为 $g(f(x))$ 的连续点. 所以 $f(x)$ 的连续点集为 $g(f(x))$ 连续点集的子集, 也就是说, $g(f(x))$ 的不连续点集是 $f(x)$ 的不连续点集的子集. 由于 $f(x)$ 在闭区间 $[a, b]$ 上 Riemann 可积, 因此 $f(x)$ 在 $[a, b]$ 上的不连续点集是零测集, 而零测集的子集都是零测集. 这就说明了 $g(f(x))$ 的不连续点集也是零测集, 故 $g(f(x))$ 在 $[a, b]$ 上 Riemann 可积.
+方法一：利用有界函数 Riemann 可积的 Lebesgue 判别法. 设 $x_0$ 为 $f(x)$ 的连续点, 由于 $g(u)$ 在 $u=f(x_0)$ 点处连续, 因此 $x_0$ 为 $g(f(x))$ 的连续点. 所以 $f(x)$ 的连续点集为 $g(f(x))$ 连续点集的子集, 也就是说, $g(f(x))$ 的不连续点集是 $f(x)$ 的不连续点集的子集. 由于 $f(x)$ 在闭区间 $[a, b]$ 上 Riemann 可积, 因此 $f(x)$ 在 $[a, b]$ 上的不连续点集是零测集, 而零测集的子集都是零测集. 这就说明了 $g(f(x))$ 的不连续点集也是零测集, 故 $g(f(x))$ 在 $[a, b]$ 上 Riemann 可积.
 
 方法二: 由于 $g(x)$ 在闭区间 $[A, B]$ 上连续, 从而是一致连续的, 从而 $\forall ~ \varepsilon > 0,$ 存在 $\delta > 0,$ 对所有 $u, v \in [A, B],$ 只要 $\lvert u - v \rvert < \delta,$ 就有 $\lvert g(u) - g(v) \rvert < \varepsilon.$ 又由于 $f(x)$ 在闭区间 $[a, b]$ 上 Riemann 可积, 根据由振幅给出的闭区间上有界函数 Riemann 可积的等价条件, 对于已给定的 $\varepsilon, \delta,$ 存在 $\tau > 0,$ 使得对任意的 $[a, b]$ 区间的划分 $P: a = x_0 < x_1 < \cdots < x_n = b,$ 只要 $\lambda(P) < \tau,$ 即有
 \[\sum\limits_{i=1}^n \omega(f; \Delta_i) \Delta x_i < \varepsilon \delta,\]

@@ -17,22 +17,22 @@
 % \noindent\scoringbox
 
 \begin{question}
-下列函数哪一个不一定是黎曼可积的 \paren[D]
+下列函数哪一个不一定是 Riemann 可积的 \paren[D]
 
 \begin{choices}
 \item 闭区间 $[a, b]$ 上的单调函数.
-\item $g(f(x)),$ 其中 $f$ 是闭区间 $[a, b]$ 上的黎曼可积函数, $A \leqslant f(x) \leqslant B,$ $g$ 在 $[A, B]$ 上连续.
-\item $\max\{f(x), g(x)\},$ 其中 $f(x), g(x)$ 都是闭区间 $[a, b]$ 上的黎曼可积函数.
-\item $\dfrac{f(x)}{g(x)},$ 其中 $f(x), g(x)$ 都是闭区间 $[a, b]$ 上的黎曼可积函数, $g(x)$ 恒不等于 $0.$
+\item $g(f(x)),$ 其中 $f$ 是闭区间 $[a, b]$ 上的 Riemann 可积函数, $A \leqslant f(x) \leqslant B,$ $g$ 在 $[A, B]$ 上连续.
+\item $\max\{f(x), g(x)\},$ 其中 $f(x), g(x)$ 都是闭区间 $[a, b]$ 上的 Riemann 可积函数.
+\item $\dfrac{f(x)}{g(x)},$ 其中 $f(x), g(x)$ 都是闭区间 $[a, b]$ 上的 Riemann 可积函数, $g(x)$ 恒不等于 $0.$
 \end{choices}
 \end{question}
 
 \begin{solution}
 D 的反例： $a = 0, b = 1,$ $f(x) = 1,$ $g(x) = \begin{cases}
 1, & x = 0 \\ x, & 0 < x \leqslant 1.
-\end{cases}$ 那么 $\dfrac{f(x)}{g(x)}$ 在 $[0, 1]$ 上无界, 不满足黎曼可积的必要条件.
+\end{cases}$ 那么 $\dfrac{f(x)}{g(x)}$ 在 $[0, 1]$ 上无界, 不满足 Riemann 可积的必要条件.
 
-其余选项都能直接用函数黎曼可积的勒贝格判别法进行验证 (用其它方法也可以).
+其余选项都能直接用函数 Riemann 可积的 Lebesgue 判别法进行验证 (用其它方法也可以).
 \end{solution}
 
 \begin{question}
@@ -40,7 +40,7 @@ D 的反例： $a = 0, b = 1,$ $f(x) = 1,$ $g(x) = \begin{cases}
 
 \begin{choices}
 \item 设反常积分 $\int_a^{+\infty} f(x) \mathrm{d} x$ 收敛, 且函数 $f$ 在 $[a, +\infty)$ 上一致连续, 则必有 $\lim\limits_{x \to +\infty} f(x) = 0.$
-\item 设定义在闭区间 $[a, b]$ 上的函数 $f(x)$ 黎曼可积, 改变 $f(x)$ 在所有有理点处 (即$x \in \mathbb{Q} \cap* [a, b]$) 的值, 新得到的函数必定仍是黎曼可积的.
+\item 设定义在闭区间 $[a, b]$ 上的函数 $f(x)$ Riemann 可积, 改变 $f(x)$ 在所有有理点处 (即$x \in \mathbb{Q} \cap* [a, b]$) 的值, 新得到的函数必定仍是 Riemann 可积的.
 \item 设无穷乘积 $\prod\limits_{n=1}^{\infty} p_n$ 的部分积序列 $\left\{ P_n = \prod\limits_{k=1}^{n} p_k \right\}$ 收敛到一个有限实数, 则无穷乘积必收敛.
 \item 设 $\sum\limits_{n=1}^{\infty} a_n, \sum\limits_{n=1}^{\infty} b_n$ 为两个数项级数, 满足 $\lim\limits_{n\to\infty} \dfrac{a_n}{b_n} = 1,$ 则这两个数项级数必具有相同的敛散性.
 \end{choices}
@@ -215,22 +215,22 @@ V & = \int_{-a}^a \pi y^2 \mathrm{d} x = 2 \int_0^a \pi y^2 \mathrm{d} x = 2 \pi
 \begin{question}[points = 6]
 设 $g(x)$ 是定义在区间 $[a, b]$ 上的实值函数, 称它是$[a, b]$ 上的绝对连续函数, 若对任意 $\varepsilon > 0,$ 都存在 $\delta > 0,$ 使得任取 $[a, b]$ 中任意有限个互不交叠的子区间 $[a_1, b_1],$ $[a_2, b_2],$ $\dots,$ $[a_n, b_n],$ 只要 $\sum\limits_{k=1}^n (b_k - a_k) < \delta,$ 就有 $\sum\limits_{k=1}^n \lvert g(b_k) - g(a_k) \rvert < \varepsilon.$
 
-设 $f(x)$ 是区间 $[a, b]$ 上的黎曼可积函数, $F(x) : = \int_{a}^{x} f(t) dt,$ $x \in [a, b],$ 为 $f(x)$ 的变上限积分, 请证明 $F(x)$ 是 $[a, b]$ 上的绝对连续函数.
+设 $f(x)$ 是区间 $[a, b]$ 上的 Riemann 可积函数, $F(x) : = \int_{a}^{x} f(t) dt,$ $x \in [a, b],$ 为 $f(x)$ 的变上限积分, 请证明 $F(x)$ 是 $[a, b]$ 上的绝对连续函数.
 
 % \noindent\scoringbox
 \end{question}
 
 \begin{solution}
-由于 $f(x)$ 是区间 $[a, b]$ 上的黎曼可积函数, 那么它在 $[a, b]$ 上有界, 即存在 $M > 0,$ 使得 $\lvert f(x) \rvert < M$ 对所有 $x \in [a, b]$ 都成立. 对任意 $\varepsilon > 0,$ 取 $\delta = \dfrac{\varepsilon}{M} > 0,$ 那么对任取的 $[a, b]$ 中的有限个互不交叠的子区间 $[a_1, b_1],$ $[a_2, b_2],$ $\dots,$ $[a_n, b_n],$ 有
+由于 $f(x)$ 是区间 $[a, b]$ 上的 Riemann 可积函数, 那么它在 $[a, b]$ 上有界, 即存在 $M > 0,$ 使得 $\lvert f(x) \rvert < M$ 对所有 $x \in [a, b]$ 都成立. 对任意 $\varepsilon > 0,$ 取 $\delta = \dfrac{\varepsilon}{M} > 0,$ 那么对任取的 $[a, b]$ 中的有限个互不交叠的子区间 $[a_1, b_1],$ $[a_2, b_2],$ $\dots,$ $[a_n, b_n],$ 有
 \begin{align*}
 \sum\limits_{k=1}^n \lvert F(b_k) - F(a_k) \rvert & = \sum\limits_{k=1}^n \left\lvert \int_{a_k}^{b_k} f(x) \mathrm{d}x \right\rvert \leqslant \sum\limits_{k=1}^n \int_{a_k}^{b_k} \lvert f(x) \rvert \mathrm{d}x \\
 & \leqslant \sum\limits_{k=1}^n \int_{a_k}^{b_k} M \mathrm{d}x = M \sum\limits_{k=1}^n (b_k - a_k).
 \end{align*}
 于是, 只要这有限个互不交叠的子区间长度之和满足 $\sum\limits_{k=1}^n (b_k - a_k) < \delta = \dfrac{\varepsilon}{M},$ 就有
 \[\sum\limits_{k=1}^n \lvert F(b_k) - F(a_k) \rvert \leqslant M \sum\limits_{k=1}^n (b_k - a_k) < M \cdot \dfrac{\varepsilon}{M} = \varepsilon.\]
-这就证明了区间 $[a, b]$ 上的黎曼可积函数 $f(x)$ 的变上限积分函数$F(x) : = \int_{a}^{x} f(t) dt$ 是 $[a, b]$ 上的绝对连续函数.
+这就证明了区间 $[a, b]$ 上的 Riemann 可积函数 $f(x)$ 的变上限积分函数$F(x) : = \int_{a}^{x} f(t) dt$ 是 $[a, b]$ 上的绝对连续函数.
 
-这题主要考察了闭区间上黎曼可积函数的必要条件: 函数有界. 之后学实分析, 勒贝格可积函数 (不一定有界) 的变上限积分仍然是绝对连续的.
+这题主要考察了闭区间上 Riemann 可积函数的必要条件: 函数有界. 之后学实分析, Lebesgue 可积函数 (不一定有界) 的变上限积分仍然是绝对连续的.
 \end{solution}
 
 \begin{question}[points = 10]
@@ -249,11 +249,11 @@ V & = \int_{-a}^a \pi y^2 \mathrm{d} x = 2 \int_0^a \pi y^2 \mathrm{d} x = 2 \pi
 
 \begin{solution}
 \begin{enumerate}
-\item 考虑闭区间 $[0, x],$ 那么函数 $f$ 在其上一致连续, 且黎曼可积. 类似地, 函数 $g$ 在闭区间 $[0, f(x)]$ 上一致连续且黎曼可积. 设
+\item 考虑闭区间 $[0, x],$ 那么函数 $f$ 在其上一致连续, 且 Riemann 可积. 类似地, 函数 $g$ 在闭区间 $[0, f(x)]$ 上一致连续且 Riemann 可积. 设
 \[P: ~ 0 = t_0 < t_1 < t_2 < \cdots < t_n = x\]
 为 $[0, x]$ 的一个划分,
 \[\widetilde{P}: ~ 0 = f(t_0) < f(t_1) < f(t_2) < \cdots < f(t_n) = f(x)\]
-为对应的 $[0, f(x)]$ 的划分, 那么当 $\lambda(P) \to 0$ 时, 有 $\lambda(\widetilde{P}) \to 0.$ 由于 $f, g$ 都黎曼可积, 所以有
+为对应的 $[0, f(x)]$ 的划分, 那么当 $\lambda(P) \to 0$ 时, 有 $\lambda(\widetilde{P}) \to 0.$ 由于 $f, g$ 都 Riemann 可积, 所以有
 \begin{align*}
 \int_0^x f(t) \mathrm{d}t + \int_0^{f(x)} g(t) \mathrm{d}t & = \lim\limits_{\lambda(P) \to 0} \sum\limits_{i=1}^n f(t_{i - 1}) (t_i - t_{i-1}) + \lim\limits_{\lambda(\widetilde{P}) \to 0} \sum\limits_{i=1}^n g(f(t_i)) (f(t_i) - f(t_{i - 1})) \\
 & = \lim\limits_{\lambda(P) \to 0} \sum\limits_{i=1}^n \left( f(t_{i - 1}) (t_i - t_{i - 1}) + t_i (f(t_i) - f(t_{i - 1})) \right) \\
